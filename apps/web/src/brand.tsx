@@ -46,25 +46,29 @@ export const LogoMark = ({
 /** The wordmark INNOV-AI-RH; with `reveal`, each letter fades in one after another. */
 export const Wordmark = ({
   reveal = false,
+  hidden = false,
   className = "",
 }: {
   reveal?: boolean;
+  hidden?: boolean;
   className?: string;
 }) => (
-  <span className={`select-none font-extrabold tracking-tight ${className}`} style={{ color: INK }}>
-    {WORD.split("").map((letter, index) => (
-      <span
-        key={index}
-        className={reveal ? "logo-letter" : undefined}
-        style={
-          reveal
-            ? { animationDelay: `${0.55 + index * 0.07}s`, color: letter === "A" || letter === "I" ? CYAN : INK }
-            : { color: letter === "A" || letter === "I" ? CYAN : INK }
-        }
-      >
-        {letter === "-" ? "\u2011" : letter}
-      </span>
-    ))}
+  <span
+    className={`select-none font-extrabold tracking-tight text-ink dark:text-white ${hidden ? "opacity-0" : ""} ${className}`}
+    aria-hidden={hidden}
+  >
+    {WORD.split("").map((letter, index) => {
+      const accent = letter === "A" || letter === "I";
+      return (
+        <span
+          key={index}
+          className={`${reveal && !hidden ? "logo-letter" : ""} ${accent ? "text-brand" : ""}`}
+          style={reveal && !hidden ? { animationDelay: `${index * 0.07}s` } : undefined}
+        >
+          {letter === "-" ? "\u2011" : letter}
+        </span>
+      );
+    })}
   </span>
 );
 

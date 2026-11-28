@@ -14,10 +14,11 @@ import {
   relativeDate,
 } from "../history";
 import { Markdown } from "../markdown";
+import { ThemeToggle } from "../theme";
 import { useAppName } from "../app-name";
 
-interface ChatResponse {
-  answer: string;
+interface ChatDonePayload {
+  type: "done";
   citations: Citation[];
   web_sources: WebSource[];
   model: string;
@@ -179,8 +180,27 @@ const DownloadIcon = () => (
   </svg>
 );
 
+const UploadIcon = () => (
+  <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+    <path
+      d="M8 10.5v-8m0 0L4.8 5.7M8 2.5l3.2 3.2M3 13.5h10"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+
+const SearchIcon = () => (
+  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+    <circle cx="7" cy="7" r="4.5" stroke="currentColor" strokeWidth="1.5" />
+    <path d="m10.5 10.5 3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+  </svg>
+);
+
 const TypingIndicator = ({ web }: { web: boolean }) => (
-  <div className="flex items-center gap-2 text-sm text-neutral-500">
+  <div className="flex items-center gap-2 text-sm text-neutral-500 dark:text-neutral-400">
     <span className="flex gap-1">
       <span className="typing-dot inline-block h-1.5 w-1.5 rounded-full bg-brand" />
       <span className="typing-dot inline-block h-1.5 w-1.5 rounded-full bg-brand" />
@@ -205,7 +225,7 @@ const MessageBubble = ({ message, actions }: { message: StoredMessage } & { acti
       <button
         type="button"
         onClick={() => actions.onCopy(message)}
-        className="mb-1 rounded-lg p-1.5 text-neutral-300 opacity-0 transition-all hover:bg-neutral-100 hover:text-neutral-600 group-hover:opacity-100"
+        className="mb-1 rounded-lg p-1.5 text-neutral-300 opacity-0 transition-all hover:bg-neutral-100 hover:text-neutral-600 group-hover:opacity-100 dark:text-neutral-600 dark:hover:bg-white/10 dark:hover:text-neutral-300"
         aria-label="Copier le message"
       >
         <CopyIcon />
@@ -219,39 +239,45 @@ const MessageBubble = ({ message, actions }: { message: StoredMessage } & { acti
       <div className="mt-0.5 shrink-0">
         <LogoMark size={30} spin className="drop-shadow-sm" />
       </div>
-      <div className="max-w-[88%] rounded-2xl rounded-tl-md border border-neutral-200/80 bg-white px-4 py-3 shadow-sm">
-        <Markdown content={message.content} />
-        <div className="mt-2.5 flex items-center gap-1 border-t border-neutral-100 pt-2">
-          <button
-            type="button"
-            onClick={() => actions.onSpeak(message)}
-            className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-[11.5px] font-medium text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600"
-            aria-label={actions.speaking ? "Arrêter la lecture" : "Écouter la réponse"}
-          >
-            <SpeakerIcon off={actions.speaking} />
-            {actions.speaking ? "Arrêter" : "Écouter"}
-          </button>
-          <button
-            type="button"
-            onClick={() => actions.onCopy(message)}
-            className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-[11.5px] font-medium text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600"
-            aria-label="Copier la réponse"
-          >
-            <CopyIcon />
-            Copier
-          </button>
-          {actions.canRegenerate && (
+      <div className="max-w-[88%] rounded-2xl rounded-tl-md border border-neutral-200/80 bg-white px-4 py-3 shadow-sm dark:border-white/10 dark:bg-[#131a30]">
+        {message.content ? (
+          <Markdown content={message.content} />
+        ) : (
+          <TypingIndicator web={false} />
+        )}
+        {message.content && (
+          <div className="mt-2.5 flex items-center gap-1 border-t border-neutral-100 pt-2 dark:border-white/10">
             <button
               type="button"
-              onClick={actions.onRegenerate}
-              className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-[11.5px] font-medium text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600"
-              aria-label="Régénérer la réponse"
+              onClick={() => actions.onSpeak(message)}
+              className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-[11.5px] font-medium text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600 dark:hover:bg-white/10 dark:hover:text-neutral-300"
+              aria-label={actions.speaking ? "Arrêter la lecture" : "Écouter la réponse"}
             >
-              <RegenIcon />
-              Régénérer
+              <SpeakerIcon off={actions.speaking} />
+              {actions.speaking ? "Arrêter" : "Écouter"}
             </button>
-          )}
-        </div>
+            <button
+              type="button"
+              onClick={() => actions.onCopy(message)}
+              className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-[11.5px] font-medium text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600 dark:hover:bg-white/10 dark:hover:text-neutral-300"
+              aria-label="Copier la réponse"
+            >
+              <CopyIcon />
+              Copier
+            </button>
+            {actions.canRegenerate && (
+              <button
+                type="button"
+                onClick={actions.onRegenerate}
+                className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-[11.5px] font-medium text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600 dark:hover:bg-white/10 dark:hover:text-neutral-300"
+                aria-label="Régénérer la réponse"
+              >
+                <RegenIcon />
+                Régénérer
+              </button>
+            )}
+          </div>
+        )}
         {message.citations && message.citations.length > 0 && (
           <div className="mt-1.5 flex flex-wrap gap-1.5">
             {message.citations.map((citation, index) => (
@@ -261,7 +287,7 @@ const MessageBubble = ({ message, actions }: { message: StoredMessage } & { acti
                 target="_blank"
                 rel="noreferrer"
                 title={citation.source_url}
-                className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-[11.5px] font-medium text-neutral-600 transition-colors hover:border-cyan-300 hover:bg-cyan-50 hover:text-cyan-800"
+                className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 bg-neutral-50 px-2.5 py-1 text-[11.5px] font-medium text-neutral-600 transition-colors hover:border-cyan-300 hover:bg-cyan-50 hover:text-cyan-800 dark:border-white/10 dark:bg-white/5 dark:text-neutral-300 dark:hover:border-cyan-400/40 dark:hover:bg-cyan-400/10 dark:hover:text-cyan-300"
               >
                 <svg width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
                   <path
@@ -270,7 +296,7 @@ const MessageBubble = ({ message, actions }: { message: StoredMessage } & { acti
                   />
                 </svg>
                 {citation.title.length > 42 ? `${citation.title.slice(0, 42)}…` : citation.title}
-                {citation.articles && <span className="text-cyan-700/80">· {citation.articles}</span>}
+                {citation.articles && <span className="text-cyan-700/80 dark:text-cyan-300/80">· {citation.articles}</span>}
               </a>
             ))}
           </div>
@@ -284,7 +310,7 @@ const MessageBubble = ({ message, actions }: { message: StoredMessage } & { acti
                 target="_blank"
                 rel="noreferrer"
                 title={source.url}
-                className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-[11.5px] font-medium text-amber-800 transition-colors hover:bg-amber-100"
+                className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-[11.5px] font-medium text-amber-800 transition-colors hover:bg-amber-100 dark:border-amber-400/25 dark:bg-amber-400/10 dark:text-amber-300 dark:hover:bg-amber-400/20"
               >
                 <GlobeIcon size={11} />
                 {source.title.length > 42 ? `${source.title.slice(0, 42)}…` : source.title}
@@ -322,11 +348,16 @@ const exportConversation = (conversation: Conversation) => {
       "",
     ]),
   ];
-  const blob = new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" });
+  downloadBlob(new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" }), `${slug(conversation.title || "conversation")}.md`);
+};
+
+const slug = (text: string) => text.slice(0, 40).replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-+|-+$/g, "") || "conversation";
+
+const downloadBlob = (blob: Blob, filename: string) => {
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = url;
-  link.download = `${(conversation.title || "conversation").slice(0, 40).replace(/[^\p{L}\p{N}]+/gu, "-")}.md`;
+  link.download = filename;
   link.click();
   URL.revokeObjectURL(url);
 };
@@ -344,8 +375,12 @@ const Chat = () => {
   const [recording, setRecording] = useState(false);
   const [speakingAt, setSpeakingAt] = useState<number | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const [query, setQuery] = useState("");
+  const [editingId, setEditingId] = useState<string | null>(null);
+  const [editingTitle, setEditingTitle] = useState("");
   const bottomRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
+  const importRef = useRef<HTMLInputElement>(null);
   const recognitionRef = useRef<SpeechRecognitionLike | null>(null);
   const speechSupported = useRef<boolean>(false);
 
@@ -364,18 +399,23 @@ const Chat = () => {
     };
   }, []);
 
-  // "/" focuses the input, like the pro chat apps.
+  // "/" focuses the input, ⌘K/CTRL+K opens a new conversation — the pro chat shortcuts.
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "/" && !event.metaKey && !event.ctrlKey) {
-        const target = event.target as HTMLElement | null;
-        if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
+      const target = event.target as HTMLElement | null;
+      const typing = target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA");
+      if (event.key === "/" && !event.metaKey && !event.ctrlKey && !typing) {
         event.preventDefault();
         inputRef.current?.focus();
+      }
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        startNewConversation();
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // Toast auto-hide.
@@ -396,6 +436,18 @@ const Chat = () => {
     saveConversations(next);
   }, []);
 
+  /** Updates one conversation in the list and in storage. */
+  const updateConversation = useCallback(
+    (id: string, updater: (conversation: Conversation) => Conversation) => {
+      setConversations((prev) => {
+        const next = prev.map((item) => (item.id === id ? updater(item) : item));
+        saveConversations(next);
+        return next;
+      });
+    },
+    []
+  );
+
   const startNewConversation = () => {
     setActiveId(null);
     setSidebarOpen(false);
@@ -407,6 +459,43 @@ const Chat = () => {
     const next = conversations.filter((conversation) => conversation.id !== id);
     persist(next);
     if (activeId === id) setActiveId(null);
+  };
+
+  const commitRename = () => {
+    if (editingId === null) return;
+    const title = editingTitle.trim();
+    if (title) {
+      updateConversation(editingId, (item) => ({ ...item, title }));
+    }
+    setEditingId(null);
+  };
+
+  const exportAll = () => {
+    downloadBlob(
+      new Blob([JSON.stringify(conversations, null, 2)], { type: "application/json;charset=utf-8" }),
+      "innov-ai-rh-conversations.json"
+    );
+    setToast("Historique exporté ✓");
+  };
+
+  const importAll = (file: File) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed: unknown = JSON.parse(String(reader.result));
+        if (!Array.isArray(parsed)) throw new Error("not an array");
+        const imported = parsed as Conversation[];
+        const byId = new Map(conversations.map((item) => [item.id, item]));
+        for (const item of imported) {
+          if (item && typeof item.id === "string") byId.set(item.id, item);
+        }
+        persist([...byId.values()]);
+        setToast(`${imported.length} conversation(s) importée(s) ✓`);
+      } catch {
+        setToast("Fichier invalide");
+      }
+    };
+    reader.readAsText(file);
   };
 
   /** Reads an answer aloud in the browser's French voice; clicking again stops it. */
@@ -433,7 +522,7 @@ const Chat = () => {
   const copyMessage = async (message: StoredMessage) => {
     try {
       await navigator.clipboard.writeText(message.content);
-      setToast("Réponse copiée ✓");
+      setToast("Copié ✓");
     } catch {
       setToast("Copie impossible dans ce navigateur");
     }
@@ -469,9 +558,15 @@ const Chat = () => {
     recognition.start();
   };
 
-  /** Runs the API call for a conversation and stores the answer. `list` is the fresh array. */
+  /** Streams the answer over SSE and renders it token by token. */
   const ask = async (list: Conversation[], conversation: Conversation) => {
     setLoading(true);
+    const pendingAt = Date.now();
+    updateConversation(conversation.id, (item) => ({
+      ...item,
+      messages: [...item.messages, { role: "assistant", content: "", at: pendingAt }],
+      updatedAt: pendingAt,
+    }));
     try {
       const response = await fetch("/api/v1/rh/chat", {
         method: "POST",
@@ -479,31 +574,69 @@ const Chat = () => {
         body: JSON.stringify({
           messages: conversation.messages.map(({ role, content }) => ({ role, content })),
           web,
+          stream: true,
         }),
       });
-      if (!response.ok) {
-        const body = (await response.json().catch(() => null)) as { detail?: unknown } | null;
-        const detail = body?.detail;
-        throw new Error(typeof detail === "string" ? detail : `Erreur ${response.status}`);
+      if (!response.ok || !response.body) {
+        let detail = `Erreur ${response.status}`;
+        try {
+          const body = (await response.json()) as { detail?: unknown };
+          if (typeof body.detail === "string") detail = body.detail;
+        } catch {
+          // keep the status-based message
+        }
+        throw new Error(detail);
       }
-      const data = (await response.json()) as ChatResponse;
-      const answered: Conversation = {
-        ...conversation,
-        messages: [
-          ...conversation.messages,
-          {
-            role: "assistant",
-            content: data.answer,
-            citations: data.citations,
-            web_sources: data.web_sources,
-            at: Date.now(),
-          },
-        ],
-        updatedAt: Date.now(),
-      };
-      persist(list.map((item) => (item.id === answered.id ? answered : item)));
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = "";
+      let done: ChatDonePayload | null = null;
+      for (;;) {
+        const { done: streamDone, value } = await reader.read();
+        if (streamDone) break;
+        buffer += decoder.decode(value, { stream: true });
+        let boundary: number;
+        while ((boundary = buffer.indexOf("\n\n")) >= 0) {
+          const frame = buffer.slice(0, boundary);
+          buffer = buffer.slice(boundary + 2);
+          if (!frame.startsWith("data: ")) continue;
+          const payload = JSON.parse(frame.slice(6)) as
+            | { type: "token"; text: string }
+            | { type: "status"; text: string }
+            | ChatDonePayload
+            | { type: "error"; message: string };
+          if (payload.type === "token") {
+            const text = payload.text;
+            updateConversation(conversation.id, (item) => ({
+              ...item,
+              messages: item.messages.map((message) =>
+                message.at === pendingAt ? { ...message, content: message.content + text } : message
+              ),
+            }));
+          } else if (payload.type === "done") {
+            done = payload;
+          } else if (payload.type === "error") {
+            throw new Error(payload.message);
+          }
+        }
+      }
+      if (done) {
+        updateConversation(conversation.id, (item) => ({
+          ...item,
+          messages: item.messages.map((message) =>
+            message.at === pendingAt
+              ? { ...message, citations: done!.citations, web_sources: done!.web_sources }
+              : message
+          ),
+          updatedAt: Date.now(),
+        }));
+      }
     } catch (err) {
       setError(err instanceof Error ? err.message : "Une erreur est survenue.");
+      updateConversation(conversation.id, (item) => ({
+        ...item,
+        messages: item.messages.filter((message) => message.at !== pendingAt),
+      }));
     } finally {
       setLoading(false);
     }
@@ -568,14 +701,18 @@ const Chat = () => {
     void ask(list, trimmed);
   };
 
+  const visibleConversations = conversations.filter((conversation) =>
+    conversation.title.toLowerCase().includes(query.trim().toLowerCase())
+  );
+
   const sidebar = (
-    <div className="flex h-full w-72 flex-col border-r border-neutral-200/70 bg-white">
+    <div className="flex h-full w-72 flex-col border-r border-neutral-200/70 bg-white dark:border-white/10 dark:bg-[#0d1326]">
       <div className="flex items-center justify-between px-4 pt-5 pb-4">
         <Logo size={34} spin />
         <button
           type="button"
           onClick={() => setSidebarOpen(false)}
-          className="rounded-lg p-1.5 text-neutral-500 hover:bg-neutral-100 lg:hidden"
+          className="rounded-lg p-1.5 text-neutral-500 hover:bg-neutral-100 dark:text-neutral-400 dark:hover:bg-white/10 lg:hidden"
           aria-label="Fermer le menu"
         >
           <CloseIcon />
@@ -586,72 +723,136 @@ const Chat = () => {
           type="button"
           onClick={startNewConversation}
           className="group flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-ink to-[#26335c] px-3 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:shadow-md hover:brightness-110 active:scale-[0.98]"
+          title="Nouvelle conversation (⌘K)"
         >
           <PlusIcon />
           Nouvelle conversation
         </button>
       </div>
-      <nav className="thin-scrollbar mt-4 flex-1 space-y-1 overflow-y-auto px-3 pb-4">
+      <div className="mt-3 px-3">
+        <div className="flex items-center gap-2 rounded-xl border border-neutral-200 bg-neutral-50 px-2.5 py-1.5 dark:border-white/10 dark:bg-white/5">
+          <span className="text-neutral-400 dark:text-neutral-500">
+            <SearchIcon />
+          </span>
+          <input
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder="Rechercher…"
+            className="w-full bg-transparent text-[13px] text-neutral-700 placeholder:text-neutral-400 focus:outline-none dark:text-neutral-200 dark:placeholder:text-neutral-500"
+          />
+        </div>
+      </div>
+      <nav className="thin-scrollbar mt-3 flex-1 space-y-1 overflow-y-auto px-3 pb-4">
         {hydrated && conversations.length === 0 && (
-          <p className="px-2 pt-4 text-xs leading-relaxed text-neutral-400">
+          <p className="px-2 pt-4 text-xs leading-relaxed text-neutral-400 dark:text-neutral-500">
             Vos conversations resteront enregistrées sur cet appareil.
           </p>
         )}
-        {conversations.map((conversation) => (
+        {visibleConversations.map((conversation) => (
           <div
             key={conversation.id}
             className={`group flex items-center gap-2 rounded-xl px-2.5 py-2 text-sm transition-colors ${
               conversation.id === activeId
-                ? "bg-cyan-50 text-ink"
-                : "text-neutral-700 hover:bg-neutral-100"
+                ? "bg-cyan-50 text-ink dark:bg-cyan-400/10 dark:text-white"
+                : "text-neutral-700 hover:bg-neutral-100 dark:text-neutral-300 dark:hover:bg-white/5"
             }`}
           >
-            <button
-              type="button"
-              onClick={() => {
-                setActiveId(conversation.id);
-                setSidebarOpen(false);
-                setError(null);
-              }}
-              className="flex min-w-0 flex-1 flex-col items-start text-left"
-            >
-              <span className="w-full truncate font-medium">
-                {conversation.title || "Conversation"}
-              </span>
-              <span
-                className={`text-[11px] ${
-                  conversation.id === activeId ? "text-cyan-600" : "text-neutral-400"
-                }`}
+            {editingId === conversation.id ? (
+              <input
+                autoFocus
+                value={editingTitle}
+                onChange={(event) => setEditingTitle(event.target.value)}
+                onBlur={commitRename}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter") commitRename();
+                  if (event.key === "Escape") setEditingId(null);
+                }}
+                className="min-w-0 flex-1 rounded-lg border border-cyan-300 bg-white px-1.5 py-0.5 text-[13px] font-medium text-neutral-800 focus:outline-none dark:border-cyan-400/50 dark:bg-[#131a30] dark:text-neutral-100"
+              />
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  setActiveId(conversation.id);
+                  setSidebarOpen(false);
+                  setError(null);
+                }}
+                onDoubleClick={() => {
+                  setEditingId(conversation.id);
+                  setEditingTitle(conversation.title);
+                }}
+                className="flex min-w-0 flex-1 flex-col items-start text-left"
+                title="Double-clic pour renommer"
               >
-                {relativeDate(conversation.updatedAt)}
-              </span>
-            </button>
-            <button
-              type="button"
-              onClick={() => removeConversation(conversation.id)}
-              className="rounded-lg p-1.5 text-neutral-400 opacity-0 transition-all hover:bg-red-50 hover:text-red-600 group-hover:opacity-100"
-              aria-label="Supprimer la conversation"
-            >
-              <TrashIcon />
-            </button>
+                <span className="w-full truncate font-medium">
+                  {conversation.title || "Conversation"}
+                </span>
+                <span
+                  className={`text-[11px] ${
+                    conversation.id === activeId ? "text-cyan-600 dark:text-cyan-300" : "text-neutral-400 dark:text-neutral-500"
+                  }`}
+                >
+                  {relativeDate(conversation.updatedAt)}
+                </span>
+              </button>
+            )}
+            {editingId !== conversation.id && (
+              <button
+                type="button"
+                onClick={() => removeConversation(conversation.id)}
+                className="rounded-lg p-1.5 text-neutral-400 opacity-0 transition-all hover:bg-red-50 hover:text-red-600 group-hover:opacity-100 dark:hover:bg-red-400/10 dark:hover:text-red-400"
+                aria-label="Supprimer la conversation"
+              >
+                <TrashIcon />
+              </button>
+            )}
           </div>
         ))}
       </nav>
-      <div className="border-t border-neutral-100 px-4 py-3">
+      <div className="flex items-center justify-between border-t border-neutral-100 px-4 py-3 dark:border-white/10">
         <a
           href="https://sgg-mali.ml"
           target="_blank"
           rel="noreferrer"
-          className="text-[10.5px] leading-snug text-neutral-400 transition-colors hover:text-cyan-600"
+          className="text-[10.5px] leading-snug text-neutral-400 transition-colors hover:text-cyan-600 dark:text-neutral-500 dark:hover:text-cyan-300"
         >
           Information à titre indicatif — pas un conseil juridique · Textes : sgg-mali.ml ↗
         </a>
+        <div className="flex shrink-0 gap-1">
+          <button
+            type="button"
+            onClick={exportAll}
+            className="rounded-lg p-1.5 text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600 dark:hover:bg-white/10 dark:hover:text-neutral-300"
+            title="Exporter tout l'historique (JSON)"
+          >
+            <DownloadIcon />
+          </button>
+          <button
+            type="button"
+            onClick={() => importRef.current?.click()}
+            className="rounded-lg p-1.5 text-neutral-400 transition-colors hover:bg-neutral-100 hover:text-neutral-600 dark:hover:bg-white/10 dark:hover:text-neutral-300"
+            title="Importer un historique (JSON)"
+          >
+            <UploadIcon />
+          </button>
+          <input
+            ref={importRef}
+            type="file"
+            accept="application/json"
+            className="hidden"
+            onChange={(event) => {
+              const file = event.target.files?.[0];
+              if (file) importAll(file);
+              event.target.value = "";
+            }}
+          />
+        </div>
       </div>
     </div>
   );
 
   return (
-    <div className="flex h-full overflow-hidden bg-gradient-to-b from-neutral-50 to-white">
+    <div className="flex h-full overflow-hidden bg-gradient-to-b from-neutral-50 to-white dark:from-[#0a0e1c] dark:to-[#0a0e1c]">
       <aside className="hidden lg:block">{sidebar}</aside>
       {sidebarOpen && (
         <div className="fixed inset-0 z-40 lg:hidden">
@@ -664,20 +865,20 @@ const Chat = () => {
       )}
 
       <main className="flex min-w-0 flex-1 flex-col">
-        <header className="flex items-center gap-3 border-b border-neutral-200/70 bg-white/70 px-4 py-3 backdrop-blur-md sm:px-6">
+        <header className="flex items-center gap-3 border-b border-neutral-200/70 bg-white/70 px-4 py-3 backdrop-blur-md dark:border-white/10 dark:bg-[#0d1326]/70 sm:px-6">
           <button
             type="button"
             onClick={() => setSidebarOpen(true)}
-            className="rounded-lg p-1.5 text-neutral-600 hover:bg-neutral-100 lg:hidden"
+            className="rounded-lg p-1.5 text-neutral-600 hover:bg-neutral-100 dark:text-neutral-300 dark:hover:bg-white/10 lg:hidden"
             aria-label="Ouvrir le menu"
           >
             <MenuIcon />
           </button>
           <div className="flex min-w-0 flex-1 flex-col">
-            <span className="truncate text-sm font-semibold text-neutral-800">
+            <span className="truncate text-sm font-semibold text-neutral-800 dark:text-neutral-100">
               {active?.title || appName}
             </span>
-            <span className="text-[11px] text-neutral-400">RH & droit du travail malien</span>
+            <span className="text-[11px] text-neutral-400 dark:text-neutral-500">RH & droit du travail malien</span>
           </div>
           {active && (
             <button
@@ -686,17 +887,18 @@ const Chat = () => {
                 exportConversation(active);
                 setToast("Conversation exportée ✓");
               }}
-              className="hidden items-center gap-1.5 rounded-lg border border-neutral-200 px-2.5 py-1.5 text-[12px] font-medium text-neutral-600 transition-colors hover:border-cyan-300 hover:bg-cyan-50 hover:text-cyan-800 sm:inline-flex"
+              className="hidden items-center gap-1.5 rounded-lg border border-neutral-200 px-2.5 py-1.5 text-[12px] font-medium text-neutral-600 transition-colors hover:border-cyan-300 hover:bg-cyan-50 hover:text-cyan-800 dark:border-white/10 dark:text-neutral-300 dark:hover:border-cyan-400/40 dark:hover:bg-cyan-400/10 dark:hover:text-cyan-300 sm:inline-flex"
               title="Télécharger la conversation en Markdown"
             >
               <DownloadIcon />
               Exporter
             </button>
           )}
-          <span className="hidden items-center gap-1.5 rounded-full border border-cyan-200 bg-cyan-50 px-2.5 py-1 text-[11px] font-medium text-cyan-700 sm:inline-flex">
+          <span className="hidden items-center gap-1.5 rounded-full border border-cyan-200 bg-cyan-50 px-2.5 py-1 text-[11px] font-medium text-cyan-700 dark:border-cyan-400/30 dark:bg-cyan-400/10 dark:text-cyan-300 sm:inline-flex">
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
             mistral-large-latest
           </span>
+          <ThemeToggle />
         </header>
 
         <section className="thin-scrollbar flex-1 overflow-y-auto px-4 py-6 sm:px-6">
@@ -704,11 +906,11 @@ const Chat = () => {
             {active === null && (
               <div className="animate-fade-in-up flex flex-col items-center pt-6 sm:pt-12">
                 <LogoMark size={64} spin className="drop-shadow-md" />
-                <h1 className="mt-5 text-center text-2xl font-semibold tracking-tight text-neutral-900 sm:text-3xl">
+                <h1 className="mt-5 text-center text-2xl font-semibold tracking-tight text-neutral-900 dark:text-white sm:text-3xl">
                   <span className="text-shimmer">Posez votre question</span> — RH, droit du travail
                   malien
                 </h1>
-                <p className="mt-2 max-w-md text-center text-sm leading-relaxed text-neutral-500">
+                <p className="mt-2 max-w-md text-center text-sm leading-relaxed text-neutral-500 dark:text-neutral-400">
                   Des réponses sourcées, article par article, à partir des textes officiels.
                 </p>
                 <div className="mt-8 grid w-full max-w-2xl grid-cols-1 gap-2.5 sm:grid-cols-2">
@@ -718,11 +920,11 @@ const Chat = () => {
                       type="button"
                       onClick={() => send(suggestion.text)}
                       style={{ animationDelay: `${index * 60}ms` }}
-                      className="animate-fade-in-up group flex items-start gap-3 rounded-xl border border-neutral-200 bg-white px-4 py-3 text-left text-[13.5px] leading-snug text-neutral-700 shadow-sm transition-all hover:-translate-y-0.5 hover:border-cyan-300 hover:shadow-md"
+                      className="animate-fade-in-up group flex items-start gap-3 rounded-xl border border-neutral-200 bg-white px-4 py-3 text-left text-[13.5px] leading-snug text-neutral-700 shadow-sm transition-all hover:-translate-y-0.5 hover:border-cyan-300 hover:shadow-md dark:border-white/10 dark:bg-[#131a30] dark:text-neutral-200 dark:hover:border-cyan-400/40"
                     >
                       <span className="text-base">{suggestion.icon}</span>
                       <span className="flex-1">{suggestion.text}</span>
-                      <span className="mt-0.5 shrink-0 text-neutral-300 transition-all group-hover:translate-x-0.5 group-hover:text-cyan-500">
+                      <span className="mt-0.5 shrink-0 text-neutral-300 transition-all group-hover:translate-x-0.5 group-hover:text-cyan-500 dark:text-neutral-600">
                         →
                       </span>
                     </button>
@@ -741,22 +943,14 @@ const Chat = () => {
                     speaking: speakingAt === message.at,
                     onCopy: (m) => void copyMessage(m),
                     onRegenerate: regenerate,
-                    canRegenerate: isLast && message.role === "assistant" && !loading,
+                    canRegenerate: isLast && message.role === "assistant" && message.content !== "" && !loading,
                   }}
                 />
               );
             })}
-            {loading && (
-              <div className="flex gap-3">
-                <LogoMark size={30} spin className="mt-0.5 shrink-0" />
-                <div className="rounded-2xl rounded-tl-md border border-neutral-200/80 bg-white px-4 py-3 shadow-sm">
-                  <TypingIndicator web={web} />
-                </div>
-              </div>
-            )}
             {error && (
               <div className="animate-fade-in-up flex justify-start">
-                <div className="rounded-2xl border border-red-200 bg-red-50 px-4 py-2.5 text-sm text-red-700">
+                <div className="rounded-2xl border border-red-200 bg-red-50 px-4 py-2.5 text-sm text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300">
                   {error}
                 </div>
               </div>
@@ -766,22 +960,22 @@ const Chat = () => {
         </section>
 
         <form
-          className="border-t border-neutral-200/70 bg-white/70 px-4 pt-4 pb-3 backdrop-blur-md sm:px-6"
+          className="border-t border-neutral-200/70 bg-white/70 px-4 pt-4 pb-3 backdrop-blur-md dark:border-white/10 dark:bg-[#0d1326]/70 sm:px-6"
           onSubmit={(event) => {
             event.preventDefault();
             send(input);
           }}
         >
           <div className="mx-auto max-w-3xl">
-            <div className="flex items-end gap-2 rounded-2xl border border-neutral-300 bg-white p-2 shadow-sm transition-shadow focus-within:border-brand focus-within:shadow-md">
+            <div className="flex items-end gap-2 rounded-2xl border border-neutral-300 bg-white p-2 shadow-sm transition-shadow focus-within:border-brand focus-within:shadow-md dark:border-white/15 dark:bg-[#131a30]">
               {speechSupported.current && (
                 <button
                   type="button"
                   onClick={toggleRecording}
                   className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl transition-all ${
                     recording
-                      ? "animate-pulse bg-red-100 text-red-600"
-                      : "text-neutral-400 hover:bg-neutral-100 hover:text-neutral-600"
+                      ? "animate-pulse bg-red-100 text-red-600 dark:bg-red-400/15 dark:text-red-400"
+                      : "text-neutral-400 hover:bg-neutral-100 hover:text-neutral-600 dark:text-neutral-500 dark:hover:bg-white/10 dark:hover:text-neutral-300"
                   }`}
                   aria-label={recording ? "Arrêter la dictée" : "Dicter"}
                 >
@@ -800,15 +994,15 @@ const Chat = () => {
                 }}
                 rows={1}
                 placeholder="Votre question sur le droit du travail au Mali…  ( / pour focus )"
-                className="thin-scrollbar max-h-36 flex-1 resize-none bg-transparent px-2.5 py-1.5 text-[15px] text-neutral-800 placeholder:text-neutral-400 focus:outline-none"
+                className="thin-scrollbar max-h-36 flex-1 resize-none bg-transparent px-2.5 py-1.5 text-[15px] text-neutral-800 placeholder:text-neutral-400 focus:outline-none dark:text-neutral-100 dark:placeholder:text-neutral-500"
               />
               <button
                 type="button"
                 onClick={() => setWeb((enabled) => !enabled)}
                 className={`flex h-9 shrink-0 items-center gap-1.5 rounded-xl px-2.5 text-[12px] font-medium transition-all ${
                   web
-                    ? "bg-amber-100 text-amber-800"
-                    : "text-neutral-400 hover:bg-neutral-100 hover:text-neutral-600"
+                    ? "bg-amber-100 text-amber-800 dark:bg-amber-400/15 dark:text-amber-300"
+                    : "text-neutral-400 hover:bg-neutral-100 hover:text-neutral-600 dark:text-neutral-500 dark:hover:bg-white/10 dark:hover:text-neutral-300"
                 }`}
                 title="Rechercher aussi sur le web les informations récentes"
                 aria-pressed={web}

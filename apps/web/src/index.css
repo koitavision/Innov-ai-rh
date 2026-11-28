@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @import "@fontsource-variable/inter";
 
+/* Dark mode is class-based: the toggle puts `.dark` on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer base {
   html,
   body {
@@ -20,6 +23,19 @@
       -apple-system,
       "Segoe UI",
       sans-serif;
+  }
+
+  .dark body {
+    background-color: #0a0e1c;
+    color: #e5e7eb;
+  }
+
+  .dark .thin-scrollbar {
+    scrollbar-color: rgb(55 65 81) transparent;
+  }
+
+  .dark .thin-scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgb(55 65 81);
   }
 }
 
@@ -94,6 +110,11 @@
 
 .logo-spin {
   animation: logo-rotate 5s linear infinite;
+}
+
+/* The hero's opening turn: one fast revolution before the wordmark appears. */
+.logo-spin-fast {
+  animation: logo-rotate 1.4s cubic-bezier(0.6, 0, 0.3, 1) infinite;
 }
 
 /* The wordmark revealing itself letter by letter after the ring has spun up. */
@@ -228,6 +249,7 @@
   .typing-dot,
   .text-shimmer,
   .logo-spin,
+  .logo-spin-fast,
   .logo-letter,
   .blob-drift,
   .blob-drift-slow,

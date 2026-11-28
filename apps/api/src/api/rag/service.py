@@ -152,5 +152,51 @@ class RagService:
             return "".join(parts), hits, rh_env.rh_model
         return str(text), hits, rh_env.rh_model
 
+    async def answer_stream(
+        self,
+        client: Mistral,
+        messages: list[dict[str, str]],
+        top_k: int,
+        extra_context: str = "",
+    ):
+        """Streaming variant of ``answer``: yields ("token", text) events, then a final
+        ("done", hits, model) event, so a host can render the answer as it arrives."""
+        await self.ensure_embedded(client)
+        query = messages[-1]["content"]
+        query_vector = (await self.embed_texts(client, [query]))[0]
+        hits = self.retrieve(query_vector, top_k)
+        context = self.build_context(hits, rh_env.rh_max_context_chars)
+        if extra_context:
+            context = f"{context}\n\n{extra_context}"
+        system = f"{self.system_prompt}\n{context}"
+        history = messages[:-1][-rh_env.rh_history_limit :]
+        chat_messages = [{"role": "system", "content": system}]
+        chat_messages.extend({"role": message["role"], "content": message["content"]} for message in history)
+        chat_messages.append({"role": "user", "content": query})
+        stream = await client.chat.stream_async(
+            model=rh_env.rh_model,
+            messages=chat_messages,
+            temperature=0.2,
+            max_tokens=2048,
+        )
+        async for event in stream:
+            if not event.choices:
+                continue
+            delta = event.choices[0].delta
+            content = delta.content
+            if isinstance(content, str) and content:
+                yield "token", content
+            elif isinstance(content, list):
+                for part in content:
+                    if isinstance(part, dict):
+                        value = part.get("text", "")
+                        if isinstance(value, str) and value:
+                            yield "token", value
+                    else:
+                        value = getattr(part, "text", None)
+                        if isinstance(value, str) and value:
+                            yield "token", value
+        yield "done", hits, rh_env.rh_model
+
 
 service = RagService()

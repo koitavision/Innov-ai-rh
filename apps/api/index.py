@@ -13,6 +13,8 @@ apart from the legal citations.
 import json
 import os
 import sys
+import time
+from collections import defaultdict, deque
 from pathlib import Path
 
 _SRC = Path(__file__).resolve().parent
@@ -20,7 +22,8 @@ for entry in (str(_SRC / "src"), str(_SRC)):
     if entry not in sys.path:
         sys.path.insert(0, entry)
 
-from fastapi import FastAPI, HTTPException  # noqa: E402
+from fastapi import FastAPI, HTTPException, Request  # noqa: E402
+from fastapi.responses import StreamingResponse  # noqa: E402
 from mistralai.client import Mistral  # noqa: E402
 from pydantic import BaseModel, Field  # noqa: E402
 from typing import Literal  # noqa: E402
@@ -30,6 +33,23 @@ from api.routers.api.v1.rh.sources import router as sources_router  # noqa: E402
 from api.routers.api.v1.rh.status import router as status_router  # noqa: E402
 
 app = FastAPI(title="INNOV RH Mali", docs_url=None, redoc_url=None, openapi_url=None)
+
+# In-memory per-IP rate limit, best effort on serverless: each instance keeps its own
+# bucket, which still caps a single hot instance from burning the Mistral budget.
+_RATE_LIMIT = 15
+_RATE_WINDOW_SECONDS = 60
+_buckets: dict[str, deque[float]] = defaultdict(deque)
+
+
+def _rate_limited(host: str) -> bool:
+    now = time.monotonic()
+    bucket = _buckets[host]
+    while bucket and now - bucket[0] > _RATE_WINDOW_SECONDS:
+        bucket.popleft()
+    if len(bucket) >= _RATE_LIMIT:
+        return True
+    bucket.append(now)
+    return False
 
 VEILLE_MODEL = os.environ.get("RH_VEILLE_MODEL", "mistral-small-latest")
 
@@ -118,6 +138,7 @@ class ChatRequest(BaseModel):
     messages: list[ChatMessage] = Field(min_length=1)
     top_k: int | None = Field(default=None, ge=1, le=20)
     web: bool = False
+    stream: bool = True
 
 
 class Citation(BaseModel):
@@ -145,57 +166,98 @@ async def health() -> dict[str, str]:
     return {"status": "ok"}
 
 
-@app.post("/api/v1/rh/chat", response_model=ChatResponse)
-async def chat(request: ChatRequest) -> ChatResponse:
+def _citations_payload(hits) -> list[dict]:
+    return [
+        {
+            "file": chunk.file,
+            "title": chunk.title,
+            "articles": chunk.articles,
+            "source_url": chunk.source_url,
+            "score": round(score, 4),
+        }
+        for chunk, score in hits
+    ]
+
+
+@app.post("/api/v1/rh/chat")
+async def chat(request: ChatRequest, http_request: Request):
     messages = [message.model_dump() for message in request.messages]
     if messages[-1]["role"] != "user":
         raise HTTPException(status_code=422, detail="The last message must come from the user.")
+    if _rate_limited(http_request.client.host if http_request.client else "unknown"):
+        raise HTTPException(status_code=429, detail="Trop de requêtes, réessayez dans une minute.")
     client = _mistral_client()
     question = messages[-1]["content"]
+    top_k = request.top_k or 8
 
-    extra_context = ""
-    web_sources: list[WebSource] = []
-    if request.web:
-        try:
-            findings, sources = await run_web_veille(client, question)
-        except HTTPException:
-            raise
-        except Exception:  # noqa: BLE001 - web veille is an enhancement, never a hard failure
-            findings, sources = "", []
-        web_sources = [WebSource(title=source["title"], url=source["url"]) for source in sources]
-        if findings:
-            listing = "\n".join(f"- {source['title']} — {source['url']}" for source in sources)
-            extra_context = (
-                "### VEILLE WEB — informations récentes NON OFFICIELLES (à vérifier)\n"
-                f"{findings}\n\nSources web consultées :\n{listing}\n"
-                "Utilise ces éléments seulement pour signaler ce qui est récent ou a changé ; "
-                "fonde toujours la réponse sur les textes officiels du corpus ci-dessus, et "
-                "mentionne que les éléments de veille doivent être vérifiés au Journal officiel."
-            )
-
-    try:
-        answer, hits, model = await service.answer(
-            client, messages, request.top_k or 8, extra_context=extra_context
+    if request.stream:
+        return StreamingResponse(
+            _sse_chat(client, messages, top_k, question, request.web),
+            media_type="text/event-stream",
+            headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
         )
-    except HTTPException:
-        raise
+
+    extra_context, web_sources = await _maybe_veille(client, question, request.web)
+    try:
+        answer, hits, model = await service.answer(client, messages, top_k, extra_context=extra_context)
     except Exception as error:  # noqa: BLE001 - surface SDK failures to the caller
         raise HTTPException(status_code=502, detail=f"Mistral API error: {error}") from error
     return ChatResponse(
         answer=answer,
-        citations=[
-            Citation(
-                file=chunk.file,
-                title=chunk.title,
-                articles=chunk.articles,
-                source_url=chunk.source_url,
-                score=round(score, 4),
-            )
-            for chunk, score in hits
-        ],
+        citations=[Citation(**item) for item in _citations_payload(hits)],
         web_sources=web_sources,
         model=model,
     )
+
+
+async def _maybe_veille(client: Mistral, question: str, web: bool) -> tuple[str, list[WebSource]]:
+    """The optional web-search pass; its findings become clearly-labelled extra context."""
+    if not web:
+        return "", []
+    try:
+        findings, sources = await run_web_veille(client, question)
+    except Exception:  # noqa: BLE001 - web veille is an enhancement, never a hard failure
+        return "", []
+    web_sources = [WebSource(title=source["title"], url=source["url"]) for source in sources]
+    if not findings:
+        return "", web_sources
+    listing = "\n".join(f"- {source['title']} — {source['url']}" for source in sources)
+    extra = (
+        "### VEILLE WEB — informations récentes NON OFFICIELLES (à vérifier)\n"
+        f"{findings}\n\nSources web consultées :\n{listing}\n"
+        "Utilise ces éléments seulement pour signaler ce qui est récent ou a changé ; "
+        "fonde toujours la réponse sur les textes officiels du corpus ci-dessus, et "
+        "mentionne que les éléments de veille doivent être vérifiés au Journal officiel."
+    )
+    return extra, web_sources
+
+
+async def _sse_chat(client: Mistral, messages: list[dict], top_k: int, question: str, web: bool):
+    """Server-sent events: token events as the answer streams, then a done event with the
+    citations and web sources, or an error event."""
+    try:
+        if web:
+            yield _sse({"type": "status", "text": "Veille web en cours…"})
+        extra_context, web_sources = await _maybe_veille(client, question, web)
+        async for event in service.answer_stream(client, messages, top_k, extra_context=extra_context):
+            if event[0] == "token":
+                yield _sse({"type": "token", "text": event[1]})
+            else:
+                _, hits, model = event
+                yield _sse(
+                    {
+                        "type": "done",
+                        "citations": _citations_payload(hits),
+                        "web_sources": [source.model_dump() for source in web_sources],
+                        "model": model,
+                    }
+                )
+    except Exception as error:  # noqa: BLE001
+        yield _sse({"type": "error", "message": f"Mistral API error: {error}"})
+
+
+def _sse(payload: dict) -> str:
+    return f"data: {json.dumps(payload, ensure_ascii=False)}\n\n"
 
 
 app.include_router(sources_router, prefix="/api/v1/rh/sources")
