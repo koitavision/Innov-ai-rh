@@ -86,6 +86,22 @@ export default defineConfig(async ({ mode }) => ({
       // to a browser that accepts them: `node .output/server/index.mjs` compresses nothing on the
       // fly, so without them a page's JS and CSS cross the wire uncompressed.
       compressPublicAssets: { brotli: true, gzip: true },
+      // Security headers on every response the server sends. No frame-ancestors /
+      // X-Frame-Options on purpose: the platform surfaces the app in its own frame, and
+      // forbidding framing would break that. The CSP allows only this origin: scripts and
+      // styles inline because TanStack Start hydrates with inline tags, and the app calls
+      // no other origin — /api is same-origin through the gateway.
+      routeRules: {
+        "/**": {
+          headers: {
+            "X-Content-Type-Options": "nosniff",
+            "Referrer-Policy": "strict-origin-when-cross-origin",
+            "Permissions-Policy": "camera=(), geolocation=(), payment=()",
+            "Content-Security-Policy":
+              "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'",
+          },
+        },
+      },
     }),
     viteReact({ compiler: true }),
     ...(await contributedPlugins()),

@@ -7,49 +7,6 @@ extrait: 6/26
 articles: "Art.D.86 ... Art.D.86"
 ---
 
-Art.D.86-12.- Lorsque le logement et la nourriture
-sont habituellement accordés en nature à l’employé
-de maison, le contrat ou la lettre d’engagement
-doivent spécifier la gratuité ou non de ces avanta-
-ges.
-
-S’ils sont fournis à titre onéreux, I’employeur ne
-peut effectuer, sur la rémunération du travailleur,
-une retenue supérieure à une somme équivalente à :
-• 2 heures et 1/2 du salaire minimum interpro-
-fessionnel garanti par journée de travail pour la
-nourriture,
-• 1/2 heure de ce même salaire par journée de
-travail pour le logement.
-
-A moins que l’employé ne continue à bénéficier
-des avantages en nature pendant la durée de son
-congé payé, leur valeur est prise en considération
-pour le calcul de l’alloca tion de congé. Elle entre
-éventuellement en compte  pour le calcul des in-
-demnités de préavis et de licenciement.
-
-Art.D.86-13.- En cas de déplacement occasionnel
-du travailleur à titre professionnel hors du lieu
-habituel d’emploi, il lui est alloué une indemnité de
-déplacement calculée comme suit :
-• 3 fois le taux horaire du salaire minimum in-
-terprofessionnel garanti, lorsque le déplace-
-ment entraîne la prise d’un repas principal en
-dehors du lieu d’emploi,
-• 6 fois le taux horaire du salaire minimum in-
-terprofessionnel garanti, lorsque le déplace-
-ment entraîne la prise de deux repas principaux
-en dehors du lieu d’emploi,
-• 9 fois le taux horaire du salaire minimum in-
-terprofessionnel garanti, lorsque le déplace-
-ment entraîne la prise de deux repas principaux
-et le couchage en dehors du lieu d’emploi.
-
-L’indemnité de déplacement n’est pas exigible
-lorsque ces prestations sont fournies en nature par
-l’employeur.
-
 Art.D.86-14.- Excepté les employés journaliers ou
 occasionnels rémunérés en fin de travail ou de
 
@@ -72,7 +29,7 @@ tout personnel de maison à l’occasion du paiement
 du salaire.
 
 Ce bulletin contient des mentions énumérées à
-l’article L.105 du Code du tr avail. La période et le
+l’article L.105 du Code du travail. La période et le
 nombre d’heures de travail doivent être indiqués en
 mentionnant, s’il y a lieu, les heures au taux normal
 et les heures supplémentaires.
@@ -109,3 +66,62 @@ maison d’habitation ou à proximité, est astreint à
 une présence continue sous réserve d’un repos de
 24 heures par semaine et d’un congé annuel de 15
 jours calendaires en sus du congé légal.
+
+Art.D.86-19.- Pour les travailleurs à temps plein, le
+décompte des heures supplémentaires est, en prin-
+cipe, déterminé dans le cadre de la semaine de tra-
+vail. Toute heure effectuée au delà de la soixan-
+tième heure dans la semaine en application du prin-
+cipe défini à l’article D.86-16 alinéa 2 ci-dessus, est
+réputée supplémentaire et donne droit à la
+rémunération suivante :
+a ) jours ouvrables :
+• de la 61ème à la 68e heure : 1/173,33 du sa-
+laire mensuel, majoré de 25 % pour chaque
+heure
+• au-delà de la 68e heure : 1/173,33 du salaire
+mensuel majoré de 40 %
+• de 50 % lorsqu’elle se situe de nuit. Est consi-
+déré comme travail de nuit, celui effectué entre
+21 heures et 5 heures du matin.
+b ) jours non ouvrables :
+• 50 % lorsqu’elle est effectuée de jour,
+• 100 % lorsqu’elle se situe de nuit.
+
+Pour les travailleurs à temps partiel et les travail-
+leurs journaliers ou occasionnels, qui ne sont pas
+soumis au principe des équivalences, le nombre
+d’heures supplémentaires est déterminé dans le
+cadre de la journée de travail. Toute heure effectuée
+au delà de la durée journalière, c’est-à-dire au delà
+de 6 heures 40 minutes de travail donne lieu aux
+majorations suivantes :
+• 25 % pour les deux premières heures ainsi ac-
+complies.
+• 50 % pour les heures suivantes.
+
+Des assouplissements peuvent être apportés aux
+règles précitées dans le cadre des articles L.131 à
+L.140 et de leurs textes d’application.
+
+Art.D.86-20.- Le repos hebdomadaire a lieu, en
+principe, le dimanche. Mais d’accord parties, il
+peut être fixé à un autre jour ou donné à raison de 2
+demi-journées dans la semaine.
+
+Art.D.86-21.- Les fêtes légales chômées par le per-
+sonnel de maison n’entraînent aucune réduction de
+salaire. Les heures de travail accomplies pendant
+les fêtes légales avec l’accord du travailleur sont
+rémunérées sous forme d’une indemnité égale au
+salaire correspondant au nombre d’heures de travail
+effectuées à cette occasion ou donnent lieu, à la
+demande de l’employé, à un repos compensateur
+équivalent, obligatoirement pris dans la semaine ou
+les deux semaines suivantes, conformément à
+l’accord intervenu entre les parties.
+
+Les heures supplémentaires effectuées à l’occasion
+d’une fête légale, en sus de l’horaire hebdomadaire,
+sont rémunérées comme il est indiqué à l’article 86-
+19 ci-dessus.

@@ -4,129 +4,8 @@ source_url: "https://sgbv-ihrda.uwazi.io/api/files/1564696030153pv6xqeufbqh.pdf"
 publisher: "IHRDA/SGBV database (miroir droit-afrique.com)"
 kind: decret
 extrait: 12/26
-articles: "Art.D.117 ... Art.D.170"
+articles: "Art.D.170 ... Art.D.170"
 ---
-
-Art.D.117-2.- Les objets confiés à un ouvrier pour
-être travaillés, façonnés, réparés ou nettoyés et qui
-n’auront pas été retirés dans le délai d’un an, pour-
-ront être vendus pourvu que soient observées les
-formes et conditions déterminées au présent article.
-L’ouvrier est tenu d’adresser sous pli recommandé
-ou par cahier de transmission, une mise en demeure
-de paiement datée et signée au donneur de
-l’ouvrage.
-
-Si, dans un délai de 8 jours, le cachet de la poste ou
-la date de transmission faisant foi, le donneur
-d’ouvrage n’a pas effectué le paiement des sommes
-dues, le professionnel qui voudra user de la faculté
-de vendre l’objet ouvré, présentera au tribunal de
-son domicile, une requête qui énoncera les faits et
-donnera pour chacun des objets la date de récep-
-tion, la désignation, le prix de façon réclamé, le
-nom du propriétaire et le lieu où l’objet aura été
-confié.
-
-L’ordonnance du juge, mise au bas de la requête et
-rendu après que le propriétaire aura été entendu ou
-appelé, s’il n’est autrement ordonné, fixera le jour,
-I’heure et lieu de la vent e, commettra l’officier
-public qui doit y procéder et contiendra, s’il y a
-lieu, I’évaluation de la créance du requérant.
-
-Art.D.117-3.- Le droit de rétention ne porte que sur
-l’objet même que l’ouvrier vient d’ouvrer et pour
-un salaire dû à raison de l’ouvrage.
-
-Un ouvrier ne peut, en aucune façon, retenir les
-objets travaillés par lui pour se faire solder le prix
-des travaux antérieurs effectués sur d’autres objets.
-
-Art.D.117-4.- Le droit de rétention ne peut être
-exercé que par de profe ssionnels à façon. Les pro-
-
-
-
-www.Droit-Afrique.com  Mali
-Décret d’application du Code du travail 13/29
-fessionnels qui travaillent dans les établissements
-publics ou privés, les chantiers, les usines, les so-
-ciétés d’État, ne peuvent prétendre retenir des ob-
-jets sur lesquels ils ont travaillé.
-
-
-Les retenues sur salaire
-(Application de l’article L.123)
-
-Art.D.123-1.- Les salaires des travailleurs au sens
-de l’article L.I du code du travail sont saisissables
-ou cessibles jusqu’à concurrence des sommes indi-
-quées à l’article D.123-2. ci-dessous.
-
-Ces sommes comprennent le salaire et ses accessoi-
-res à l’exception des indemnités insaisissables, des
-sommes allouées à titre de remboursement de frais
-exposés par le travailleur et des allocations ou in-
-demnités pour charges de famille.
-
-Art.D.123-2.- Les salaires sont cessibles ou saisis-
-sables, sur la base du salaire mensuel jusqu’à
-concurrence :
-• 1° du 1/4 pour les salaires de 20.960 F à
-62.880 F
-• 2º du 1/3 pour les salaires de 62.881 F à
-125.760 F
-• 3º de la 1/2 pour les salaires de 125.761 F à
-251.520 F
-• 4º des 3/4 pour les salaires supérieurs à
-251.521 F
-
-Lorsque les sommes consenties par les banques ou
-autres établissements financ iers l’ont été, pour ai-
-der à la construction ou à l’amélioration
-d’immeubles destinés à l’habitation, les quotités
-cessibles ou saisissables prévues au paragraphe
-précédent pourront, en vue du remboursement des
-dettes contractées à cet effet, portées au 1/3 pour
-les salaires inférieurs à 62.880 F et à la moitié pour
-les salaires inférieurs à 125.760 F.
-
-Pour le calcul de la retenue, il doit être tenu compte
-non seulement du salaire proprement dit, mais aussi
-de tous les accessoires de salaire, à l’exception tou-
-tefois des allocations supplémentaires de solde et
-primes à caractère familial de toutes indemnités
-déclarées insaisissables par la réglementation en
-vigueur, des sommes allouées à titre de rembour-
-sement de frais afférents à des déplacements ou
-hospitalisations.
-
-
-L’hygiène et la sécurité
-(Application de l’article L.170)
-
-Art.D.170-1.- Les locaux affectés au travail du
-personnel sont tenus en état constant de propreté.
-
-Le sol sera nettoyé complètement au moins une fois
-par jour. Dans les établissements ou parties
-d’établissements où le travail n’est pas organisé
-d’une façon ininterrompue de jour et de nuit, ce
-nettoyage sera effectué avant l’ouverture ou après
-la clôture du travail, mais jamais pendant le travail.
-
-Le nettoyage sera fait par aspiration, soit par tout
-autre procédé ne soulevant pas de poussière, tels
-que le lavage, I’usage de brosse ou linges humides.
-
-Les murs et les plafonds feront l’objet de fréquents
-nettoyages.
-
-Les murs des locaux seront recouverts soit d’enduit
-ou de peinture, d’un ton clair, soit d’un badigeon au
-lait de chaux qui sera refait aussi souvent que né-
-cessaire.
 
 Art.D.170-2.- Dans tous les locaux où l’on traite
 des matières organiques, altérables, ainsi que dans
@@ -144,3 +23,124 @@ dans les locaux affectés au travail et seront enlevés
 au fur et à mesure à moins qu’ils ne soient déposés
 dans des récipients métalliques hermétiquement
 clos, vidés et lavés au moins une fois par jour.
+
+Art.D.170-3.- L’atmosphère des ateliers et de tous
+autres locaux affectés au travail sera constamment
+protégée contre les émanations provenant d’égouts,
+fosses d’aisance ou de tout autre source d’infection.
+En particulier, les conduits d’évacuation des eaux
+résiduaires ou de lavage, les conduites de vidange
+des cabinets d’aisance traversant les locaux de tra-
+vail seront étanches.
+
+Dans les établissements qui déversent les eaux ré-
+siduaires ou de lavage dans un égout public ou pri-
+vé, toute communication entre l’égout et
+l’établissement sera munie d’un intercepteur hy-
+draulique (système à siphon).
+
+
+
+www.Droit-Afrique.com  Mali
+Décret d’application du Code du travail 14/29
+
+Cet intercepteur hydraulique sera fréquemment
+nettoyé et abondamment lavé au moins une fois par
+jour.
+
+Les éviers seront construits en matériaux imper-
+méables et bien joints, ils présenteront une pente
+dans la direction du tuyau d’écoulement et seront
+aménagés de façon à ne dégager aucune odeur.
+
+Les travaux dans les puits, conduites, fosses
+d’aisance, cuves ou appareils quelconques pouvant
+contenir des gaz délétères, ne seront entrepris
+qu’après que l’atmosphère aura été assainie par une
+ventilation efficace.
+
+Art.D.170-4.- Les poussières et les gaz incommo-
+des, insalubres ou toxiques seront évacués directe-
+ment au dehors des locaux de travail au fur et à
+mesure de leur production.
+
+Pour les poussières provoquées par les meules, les
+batteuses et les broyeurs et tous autres appareils
+mécaniques, il sera installé un dispositif efficace
+d’élimination des poussières.
+
+Pour les gaz lourds, tels que les vapeurs de mer-
+cure, sulfure de carbone, la ventilation aura lieu par
+descente ; les tables ou appareils de travail seront
+mis en communication directe avec le ventilateur.
+
+La pulvérisation des matières irritantes et toxiques
+ou autres opérations telles que le tamisage et
+l’emballage de ces matières, se feront mécanique-
+ment en appareils clos.
+
+Dans les cas exceptionnels où l’évacuation des me-
+sures de protection contre les poussières, vapeurs
+ou gaz irritantes ou toxiques, prescrites ci-dessus,
+serait reconnu impossible par l’inspecteur du travail
+du ressort, des masques et dispositifs de protection
+appropriés devront être mis à la disposition des
+travailleurs.
+
+Le chef d’entreprise devra prendre toutes mesures
+utiles pour que ces masques et dispositifs soient
+maintenus en bon état de fonctionnement et désin-
+fectés avant d’être attribués à un nouveau titulaire.
+
+Art.D.170-5.- Dans les locaux fermés affectés au
+travail, le cube d’air par personne employée ne
+pourra être inférieur à 7 mètres cubes.
+
+Le cube d’air sera de dix mètres au moins par per-
+sonne employée dans les laboratoires, cuisines,
+chais, il en sera de même dans les magasins, bouti-
+ques et bureaux ouverts au public.
+
+Art.D.170-6.- Les locaux fermés affectés au travail
+seront aérés. Ils seront munis de fenêtre ou autres
+ouvertures à châssis mobile donnant directement
+sur le dehors et assurant une aération suffisante
+pour empêcher une élévation exagérée de la tempé-
+rature.
+
+Dans les locaux situés en sous-sol, des mesures
+seront prises pour introduire de l’air neuf à raison
+de 30 mètres cubes au moins par heure et par per-
+sonne occupée et pour que le volume de l’air ainsi
+introduit ne soit en aucun cas inférieur par heure à
+deux fois le volume du local.
+
+Ces mesures devront être telles que l’air introduit
+dans le sous-sol soit, si besoin est, préalablement
+épuré par filtration ou tout autre moyen efficace.
+L’air usé et vicié ne sera pas évacué par les passa-
+ges et escaliers.
+
+Pour l’application de ces dispositions, est considéré
+comme local situé en sous-sol, tout local dont le
+plancher est situé à un niveau inférieur à celui du
+sol environnant lorsqu’il n’est pas muni de fenêtres
+ou autres ouvertures à châssis mobiles ouvrant di-
+rectement sur le dehors et permettant de renouveler
+l’air en quantité suffisante et de le maintenir dans
+l’état de pureté nécessaire pour assurer la santé du
+personnel.
+
+Art.D.170-7.- Pendant les interruptions de travail,
+I’air des locaux sera entièrement renouvelé.
+
+Art.D.170-8.- Les locaux fermés affectés au tra-
+vail, leurs dépendances et notamment les passages
+et escaliers seront éclairés.
+
+L’éclairage sera suffisant pour assurer la sécurité
+du travail et de la circulation.
+
+Art.D.170-9.- Il est interdit de laisser les ouvriers
+et les employés prendre leur repas dans les locaux
+affectés au travail.

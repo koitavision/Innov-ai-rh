@@ -7,65 +7,6 @@ extrait: 7/26
 articles: "Art.D.86 ... Art.D.86"
 ---
 
-Art.D.86-19.- Pour les travailleurs à temps plein, le
-décompte des heures supplémentaires est, en prin-
-cipe, déterminé dans le cadre de la semaine de tra-
-vail. Toute heure effectuée au delà de la soixan-
-tième heure dans la semaine en application du prin-
-cipe défini à l’article D.86-16 alinéa 2 ci-dessus, est
-réputée supplémentaire et donne droit à la
-rémunération suivante :
-a ) jours ouvrables :
-• de la 61ème à la 68e heure : 1/173,33 du sa-
-laire mensuel, majoré de 25 % pour chaque
-heure
-• au-delà de la 68e heure : 1/173,33 du salaire
-mensuel majoré de 40 %
-• de 50 % lorsqu’elle se situe de nuit. Est consi-
-déré comme travail de nuit, celui effectué entre
-21 heures et 5 heures du matin.
-b ) jours non ouvrables :
-• 50 % lorsqu’elle est effectuée de jour,
-• 100 % lorsqu’elle se situe de nuit.
-
-Pour les travailleurs à temps partiel et les travail-
-leurs journaliers ou occasionnels, qui ne sont pas
-soumis au principe des équivalences, le nombre
-d’heures supplémentaires est déterminé dans le
-cadre de la journée de travail. Toute heure effectuée
-au delà de la durée journa lière, c’est-à-dire au delà
-de 6 heures 40 minutes de travail donne lieu aux
-majorations suivantes :
-• 25 % pour les deux premières heures ainsi ac-
-complies.
-• 50 % pour les heures suivantes.
-
-Des assouplissements peuvent être apportés aux
-règles précitées dans le cadre des articles L.131 à
-L.140 et de leurs textes d’application.
-
-Art.D.86-20.- Le repos hebdomadaire a lieu, en
-principe, le dimanche. Mais d’accord parties, il
-peut être fixé à un autre jour ou donné à raison de 2
-demi-journées dans la semaine.
-
-Art.D.86-21.- Les fêtes légales chômées par le per-
-sonnel de maison n’entraînent aucune réduction de
-salaire. Les heures de travail accomplies pendant
-les fêtes légales avec l’accord du travailleur sont
-rémunérées sous forme d’une indemnité égale au
-salaire correspondant au nombre d’heures de travail
-effectuées à cette occasion ou donnent lieu, à la
-demande de l’employé, à un repos compensateur
-équivalent, obligatoirement pris dans la semaine ou
-les deux semaines suivantes, conformément à
-l’accord intervenu entre les parties.
-
-Les heures supplémentaires effectuées à l’occasion
-d’une fête légale, en sus de l’horaire hebdomadaire,
-sont rémunérées comme il est indiqué à l’article 86-
-19 ci-dessus.
-
 Art.D.86-22.- Le personnel de maison à temps
 plein a droit aux congés payés dans les conditions
 
@@ -120,3 +61,79 @@ Deux absences non autorisées, ni justifiées au cours
 du même mois sont considérées comme un aban-
 don de travail légitimant la rupture du contrat sans
 indemnité de licenciement ni de préavis.
+
+Art.D.86-25.- Des permissions exceptionnelles non
+déductibles de la durée du congé n’entraînant au-
+cune retenue du salaire sont accordées au personnel
+de maison dans la limite de 10 jours par an, à
+l’occasion des événements familiaux ci-après :
+• mariage du travailleur : 3 jours
+• mariage d’un de ses enfants, d’un frère ou
+d’une sœur : 1 jour,
+• décès du conjoint ou d’un descendant direct : 3
+jours,
+• décès d’un ascendant : 2 jours,
+• décès d’un beau-père ou d’une belle-mère,
+d’un frère ou d’une sœur : 2 jours,
+• naissance d’un enfant : 3 jours.
+
+Le travailleur informe l’employeur de l’événement
+au plus tard dans les 24 heures suivant la cessation
+du travail, sauf cas de force majeure.
+
+Le document attestant de l’événement peut être
+exigé par l’employeur, dans un délai de huit jours
+après l’événement.
+
+Si l’événement se produit hors du lieu d’emploi et
+nécessite le déplacement du travailleur, les délais
+ci-dessus peuvent être prolongés d’accord parties.
+Cette prolongation n’est pas rémunérée.
+
+Art.D.86-26.- La maladie ou l’accident non profes-
+sionnel de l’employé de maison entraîne la suspen-
+sion du contrat dans les conditions prévues à
+l’article L.34 du code du travail.
+
+En cas de maladie, I’employé doit prévenir son
+employeur dans les 48 heures, sauf cas de force
+majeure. Un certificat médical établi par un méde-
+cin agréé peut être exigé après 3 jours d’absence.
+
+Pendant l’arrêt de travail consécutif à la maladie ou
+à l’accident, l’employeur indemnise le travailleur
+selon les modalités prévues à l’article L.37 du code
+du travail. Il lui verse, le cas échéant, l’indemnité
+correspondant à la valeur des prestations en nature.
+
+Art.D.86-27.- Le contrat de travail est également
+suspendu pendant l’indisponibilité du travailleur
+résultant d’un accident de travail et pendant le re-
+pos de la salariée bénéficiaire d’un congé de mater-
+nité dans les conditions prévues par la législation
+en vigueur.
+
+Art.D.86-28.- Le contrat à durée déterminée peut
+être rompu en cas de faute lourde, de force majeure,
+ou d’accord parties.
+
+Lorsque l’exécution du contrat à durée déterminée
+se poursuit au delà du terme prévu sans opposition
+de l’une ou de l’autre des parties, un contrat à durée
+indéterminée est substitué au précédent contrat : il
+ne peut être rompu qu’en respectant les obligations
+relatives aux contrats à durée indéterminée.
+
+Art.D.86-29.- Lorsque l’engagement est conclu
+pour une durée indéterminée, chacune des parties
+
+
+
+www.Droit-Afrique.com  Mali
+Décret d’application du Code du travail 9/29
+peut y mettre fin en notifiant sa décision par écrit à
+l’autre partie.
+
+Cette notification doit être faite soit par lettre re-
+commandée, soit par la remise directe de la lettre
+au destinataire contre récépissé,

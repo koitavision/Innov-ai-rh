@@ -7,109 +7,6 @@ extrait: 20/26
 articles: "Art.D.189 ... Art.D.189"
 ---
 
-Art.D.189-16.- Les enfants âgés de moins de dix-
-huit ans, employés, ouvriers et apprentis, ne peu-
-vent être employés à aucun travail de nuit, entre 21
-heures et 5 heures du matin, dans tous les établis-
-sements industriels et notamment dans :
-• 1° les mines, carrières et industries extractives
-de toute nature,
-• 2° les industries dans lesquelles les produits
-sont manufacturés, modifiés, nettoyés, réparés,
-décorés, achevés, préparés pour la vente ou
-dans lesquelles les matières subissent une
-transformation ; y compris la construction des
-navires, les entreprises de démolition de maté-
-riel, ainsi que la production, la transformation
-et la transmission de la force motrice en géné-
-ral et de l’électricité.
-• 3° la construction, la reconstruction,
-l’entretien, la réparation, la modification ou la
-démolition de tous bâtiments et édifices ; che-
-min de fer, tramways, ports, docks, jetées, ca-
-naux, installations pour la navigation inté-
-rieure, routes, tunnels, ponts, viaducs, égouts
-ordinaires, puits, installations électriques, usi-
-nes à gaz, distribution d’eau, ou autres travaux
-de construction, ainsi que les travaux de prépa-
-ration et de fondation précédant les travaux ci-
-dessus ;
-• 4° le transport de personnes ou de marchandi-
-ses dans les docks, les quais, wharfs et entre-
-
-
-
-www.Droit-Afrique.com  Mali
-Décret d’application du Code du travail 22/29
-pôts ainsi que les entreprises de chargement ou
-de déchargement.
-
-La même interdiction s’applique aux établisse-
-ments commerciaux, aux professions libérales, aux
-offices publics ou ministériels, aux sociétés civiles,
-aux syndicats professionnels et aux associations de
-quelque nature que ce soit.
-
-Art.D.189-17.- Dans les industries dans lesquelles
-le travail s’applique à des matières qui seraient sus-
-ceptibles d’altération très rapide, lorsqu’un cas de
-force majeure ne pouvant êt re prévu ou empêché et
-ne présentant pas un caractère périodique, met obs-
-tacle au fonctionnement no rmal de l’établissement,
-il peut être dérogé temporairement aux dispositions
-de l’article D.189-17 ci-dessus pour les enfants de
-sexe masculin âgés de plus de seize ans, en vue de
-prévenir des accidents imminents ou de réparer des
-accidents survenus.
-
-Les chefs d’établissement devront toutefois préve-
-nir l’inspecteur du travail avant de faire usage de la
-dérogation prévue ci-dessus.
-
-Art.D.189-18.- Dans les industries énumérées ci-
-après, il peut être dérogé , sur autorisation spéciale
-délivrée par l’inspecteur du travail, aux dispositions
-de l’article D 189- 17, en ce qui concerne les en-
-fants de sexe masculin âgés de plus de seize ans qui
-sont employés aux travaux indispensables désignés
-ci-dessous et devant, en raison de leur nature, né-
-cessairement être continués jour et nuit :
-• 1° usines de fer et d’acier : travaux où l’on fait
-emploi des fours à réverbères ou à régénération
-et galvanisation de la tôle et du fil de fer (ex-
-cepté les ateliers de décapage), pour aider aux
-travaux accessoires d’affinage, de laminage, de
-martelage et de tréfilage, de préparation des
-moules pour objets de fonte moulée en pre-
-mière fusion,
-• 2° verrerie : pour présenter les outils, aider au
-soufflage et au moulage, porter dans les fours à
-recuire, en retirer les objets, sous réserve de
-l’observation des prescriptions et interdictions
-prévues aux articles D 189- 28, D 189-32 et
-aux tableaux A et B annexés,
-• 3° papeteries : pour aider les surveillants de
-machines, couper, trier, et apprêter le papier
-sous réserve de l’observation des prescriptions
-et interdictions prévues à l’article D 189-32 et
-aux tableaux A et B annexés,
-• 4° sucrerie où l’on traite  le sucre brut : pour
-laver, trier les plantes à sucre, manœuvrer les
-robinets à jus ou à eau, surveiller les filtres, ai-
-der aux batteries de diffusion, coudre des toi-
-les, laver des appareils et des ateliers.
-
-Art.D.189-19.- Dans les usines, manufactures, mi-
-nes, minières et carrières, chantiers et leurs dépen-
-dances, les enfants ne peuvent être employés les
-jours de fêtes reconnues légales, même pour ran-
-gement d’atelier.
-
-Il est toutefois dérogé aux dispositions de l’alinéa
-précédent dans les usines à feu continu, en ce qui
-concerne les enfants de sexe masculin qui devront
-bénéficier d’un jour de repos compensateur.
-
 Art.D.189-20.- Les enfants des deux sexes placés
 en apprentissage ne peuvent être tenus, les diman-
 ches, à aucun travail de leur profession.
@@ -123,12 +20,142 @@ au-delà de 10 heures du matin.
 Art.D.189-21.- Il est interdit d’employer des en-
 fants à la confection, à la manutention et à la vente
 d’écrits, d’imprimés, affiches, dessins, gravures,
-peintures, emblèmes, images  ou autres objets dont
-la vente, I’offre, I’expos ition, l’affichage, ou la
+peintures, emblèmes, images ou autres objets dont
+la vente, I’offre, I’exposition, l’affichage, ou la
 distribution sont de nature à blesser leur moralité
 ou à exercer sur eux une influence fâcheuse.
 
 Il est également interdit d’employer les enfants à
 aucun genre de travail dans les locaux où
-s’exécutent les travaux é numérés à l’alinéa précé-
+s’exécutent les travaux énumérés à l’alinéa précé-
 dent.
+
+Art.D.189-22.- Les chefs d’établissement dans
+lesquels sont employés des enfants doivent veiller
+au maintien des bonnes moeurs et à l’observation
+de la décence publique.
+
+Art.D.189-23.- Les enfants ne peuvent porter, traî-
+ner, ou pousser, tant à l’intérieur qu’à l’extérieur du
+lieu habituel du travail, des charges d’un poids su-
+périeur aux suivants :
+
+1) port des fardeaux :
+• garçons de 14 à 16ans : 15 kg
+• garçons de 16 à 18 ans : 20 kg
+• filles de 14 à 16 ans : 8 kg
+• filles de 16 à 18 ans : 10 kg
+
+2) transports par wagonnets circulant sur voie fer-
+rée :
+• garçons de 14,15,16 ou 17 ans : 500 kg, véhi-
+cule compris ;
+• filles au dessous de 16 ans : 150 kg, véhicule
+compris ;
+
+
+
+www.Droit-Afrique.com  Mali
+Décret d’application du Code du travail 23/29
+• filles de 16 ou 17 ans : 300 kg, véhicule com-
+pris ;
+
+3) transports sur brouettes :
+• garçons de 14,15,16 ou 17 ans : 40 kg, véhi-
+cule compris ;
+
+4) transports sur véhicules de 3 ou 4 roues :
+• garçons de 14,15, 16 ou 17 ans : 60 kg, véhi-
+cule compris ;
+• filles au dessous de 16 ans : 35 kg, véhicule
+compris ;
+• filles de 17 ou 18 ans : 60 kg, véhicule com-
+pris ;
+
+5) transports sur charrettes à bras :
+• garçons de 14, 15, 16 ou 17 ans : 130 kg, véhi-
+cule compris ;
+
+6) transports sur tricycles porteurs :
+• garçons de 14 ou 15 ans : 50 kg, véhicule
+compris ;
+• garçons de 16 ou 17 ans : 75 kg, véhicule
+compris ;
+
+Les modes de transport énoncés sous les nº 3, 5 et 6
+sont interdits aux enfants de sexe féminin.
+
+Le transport sur diables ou cabrouets est interdit
+aux enfants des deux sexes.
+
+Art.D.189-24.- Les enfants de sexe masculin de
+moins de seize ans ne peuvent être employés dans
+les galeries souterraines des mines, minières et car-
+rières.
+
+Les enfants âgés de 16 à 18 ans ne peuvent être
+occupés aux travaux proprement dits du mineur
+qu’à titre d’aides ou d’apprentis.
+
+Art.D.189-25.- Il est interdit d’employer les en-
+fants comme soutiers ou comme chauffeurs à bord
+des navires.
+
+Art.D.189-26.- Il est interdit d’employer les en-
+fants au graissage, au nettoyage, à la visite ou à la
+réparation des machines ou mécanismes en marche.
+
+Il est interdit d’employer les enfants dans les lo-
+caux où se trouvent des machines actionnées à la
+main ou par un moteur dont les parties dangereuses
+ne comportent pas de dispositifs de protection ap-
+propriée.
+
+Les enfants ne peuvent être employés au travail des
+cisailles et autres lames tranchantes mécaniques,
+ainsi qu’à celui des presses de toute nature, autres
+que celles mues a la main.
+
+Toutefois, il pourra être dérogé aux dispositions du
+paragraphe précédent, sur autorisation écrite déli-
+vrée, après enquête et à titre révocable, par
+l’inspecteur du travail :
+• pour les enfants âgés de plus de 15 ans, qui
+pourront être admis à travailler aux scies à ru-
+ban,
+• pour les enfants âgés de plus de 16 ans, qui
+pourront être admis à travailler aux scies circu-
+laires.
+
+Art.D.189-27.- Dans les fabriques de verres à vitre
+ou autres verreries, les enfants âgés de moins de 18
+ans ne peuvent être employés à cueillir, souffler et
+étirer le verre.
+
+Toutefois, des dérogations peuvent être accordées
+par l’inspecteur du travail, à titre révocable et après
+enquête, portant sur les conditions d’hygiène, de
+protection et de santé des enfants.
+
+Art.D.189-28.- Il est interdit d’employer des en-
+fants à l’utilisation et à la manipulation d’explosifs.
+
+Art.D.189-29.- Les enfants âgés de moins de 16
+ans ne peuvent être employés à tourner des roues
+verticales, des treuils ou des poulies.
+
+Il est interdit de préposer des enfants âgés de moins
+de 16 ans au service des robinets à vapeur.
+
+Il est interdit d’employer des enfants âgés de moins
+de 16 ans en qualité de doubleurs, dans les ateliers
+où s’opèrent le laminage et l’étirage de la verge de
+tréfilerie.
+
+Toutefois, cette disposition n’est pas applicable aux
+ateliers dans lesquels le travail des doubleurs est
+garanti par des appareils protecteurs.
+
+Il est interdit d’employer des enfants âgés de moins
+de 16 ans aux travaux exécutés à l’aide
+d’échafaudages volants.

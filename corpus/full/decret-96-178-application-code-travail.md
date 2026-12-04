@@ -89,12 +89,12 @@ Décret d’application du Code du travail 2/29
 • 2° pour les entreprises minières, industries de
 transformation et manufactures : entre 1 % et
 4 %.
-• 3° pour les autres entr eprises : entre 1 % et
+• 3° pour les autres entreprises : entre 1 % et
 5 %.
 
 Ce pourcentage est établi par rapport à l’effectif
 moyen mensuel des travailleurs employés dans
-l’entreprise dans les do uze mois précédant l’année
+l’entreprise dans les douze mois précédant l’année
 de référence.
 
 Art.D.7-4.- Les entreprises doivent fournir à
@@ -108,7 +108,7 @@ servant d’assiette au pourcentage.
 tis, au sens du présent décret, les conditions et
 délais dans lesquels cet effectif sera complété.
 
-A cet effet, un formulaire  établi par l’Office Natio-
+A cet effet, un formulaire établi par l’Office Natio-
 nal de la Main- d’Oeuvre et de l’Emploi sera mis à
 la disposition de l’employeur. Il devra le remplir en
 double exemplaire qu’il fera parvenir à l’inspecteur
@@ -118,7 +118,7 @@ Art.D.7-5.- Nul ne peut être engagé en qualité
 d’apprenti s’il n’est âgé de 14 ans au moins et de
 21 ans au plus au début de l’apprentissage. Toute-
 fois les jeunes âgés d’au moins 13 ans peuvent
-souscrire un contrat d’appr entissage s’ils justifient
+souscrire un contrat d’apprentissage s’ils justifient
 avoir effectué la scolarité du premier cycle de
 l’enseignement fondamental.
 
@@ -133,7 +133,7 @@ qu’aux travaux et services se rattachant à cet objet.
 
 L’employeur est tenu d’inscrire l’apprenti dans un
 centre de formation d’apprentis assurant
-l’enseignement correspond ant à la formation pré-
+l’enseignement correspondant à la formation pré-
 vue au contrat, dans la mesure où il existe un tel
 centre dans la localité du lieu du travail de
 l’apprenti. Il doit, dans ce cas, s’engager à faire
@@ -185,7 +185,7 @@ suivre à l’apprenti.
 
 Art.D.7-8.- L’apprenti a droit à une allocation
 d’apprentissage. Cette allocation mensuelle est
-égale à un pourcentage du  salaire minimum inter-
+égale à un pourcentage du salaire minimum inter-
 professionnel garanti. Ce pourcentage est :
 • de 25 % au moins du S.M.I.G. pendant la pre-
 mière année ;
@@ -290,7 +290,7 @@ objet de permettre à des travailleurs salariés
 dont le contrat de travail est rompu d’accéder à
 des emplois exigeant une qualification diffé-
 rente ou à des travailleurs non-salariés
-d’accéder à de nouvelle s activités profession-
+d’accéder à de nouvelles activités profession-
 nelles.
 
 Art.D.9-3.- Les actions de formation profession-
@@ -306,7 +306,7 @@ stages qu’elles prévoient,
 formation pédagogique des éducateurs et leur
 rémunération,
 • lorsqu’elles concernent des travailleurs, les
-facilités accordées, le cas  échéant, à ces der-
+facilités accordées, le cas échéant, à ces der-
 niers, pour poursuivre les stages qu’elles pré-
 voient, notamment les congés, aménagements
 ou réductions d’horaires dont ils bénéficient en
@@ -397,7 +397,7 @@ ciale,
 • 3° formule toute proposition utile en vue d’une
 meilleure adaptation des programmes et des
 méthodes aux besoins des différentes catégo-
-ries appelées à bénéfici er de la formation pro-
+ries appelées à bénéficier de la formation pro-
 fessionnelle et de la promotion sociale.
 
 Art.D.9-8.- Les autres modalités de la formation
@@ -476,7 +476,7 @@ soit à temps partiel.
 
 Art.D.86-4.- Tout engagement de personnel de
 maison, à l’exception d’un employé journalier ou
-occasionnel, fait l’objet d’ une déclaration établie
+occasionnel, fait l’objet d’une déclaration établie
 par l’employeur dans les 15 jours et adressée en
 triple exemplaire à l’organisme qui a procédé au
 placement dans les conditions prévues à l’article
@@ -493,7 +493,7 @@ I’un des exemplaires du contrat est déposé à
 l’inspection du travail.
 
 Lorsque les parties poursuivent, sans opposition de
-l’une ou de l’autre, I’exécu tion du contrat au delà
+l’une ou de l’autre, I’exécution du contrat au delà
 du terme prévu, le contrat devient un contrat à du-
 rée indéterminée.
 
@@ -639,8 +639,8 @@ travail pour le logement.
 A moins que l’employé ne continue à bénéficier
 des avantages en nature pendant la durée de son
 congé payé, leur valeur est prise en considération
-pour le calcul de l’alloca tion de congé. Elle entre
-éventuellement en compte  pour le calcul des in-
+pour le calcul de l’allocation de congé. Elle entre
+éventuellement en compte pour le calcul des in-
 demnités de préavis et de licenciement.
 
 Art.D.86-13.- En cas de déplacement occasionnel
@@ -686,7 +686,7 @@ tout personnel de maison à l’occasion du paiement
 du salaire.
 
 Ce bulletin contient des mentions énumérées à
-l’article L.105 du Code du tr avail. La période et le
+l’article L.105 du Code du travail. La période et le
 nombre d’heures de travail doivent être indiqués en
 mentionnant, s’il y a lieu, les heures au taux normal
 et les heures supplémentaires.
@@ -750,7 +750,7 @@ leurs journaliers ou occasionnels, qui ne sont pas
 soumis au principe des équivalences, le nombre
 d’heures supplémentaires est déterminé dans le
 cadre de la journée de travail. Toute heure effectuée
-au delà de la durée journa lière, c’est-à-dire au delà
+au delà de la durée journalière, c’est-à-dire au delà
 de 6 heures 40 minutes de travail donne lieu aux
 majorations suivantes :
 • 25 % pour les deux premières heures ainsi ac-
@@ -932,12 +932,12 @@ Pendant la durée du préavis, les parties sont tenues
 à leurs obligations réciproques.
 
 Toutefois, I’employé de maison, qu’il soit licencié
-ou démissionnaire, est autori sé à s’absenter chaque
-jour pendant 2 heures pour  lui faciliter la recherche
+ou démissionnaire, est autorisé à s’absenter chaque
+jour pendant 2 heures pour lui faciliter la recherche
 d’un nouvel emploi. L’utilisation par l’employé de
 ces heures de liberté n’entraîne aucune diminution
 de son salaire. Leur répartition dans le cadre de
-l’horaire de travail, es t fixée d’un commun accord,
+l’horaire de travail, est fixée d’un commun accord,
 en dehors des heures de repos. A défaut d’accord,
 elles seront prises alternativement un jour au choix
 de l’employeur, un jour au choix de l’employé. Ces
@@ -951,7 +951,7 @@ des salaires et autres avantages dont le salarié aurait
 bénéficié pendant cette période.
 
 Le délai de préavis ne peut être interrompu ou pro-
-longé même pour cas de  force majeure, sauf
+longé même pour cas de force majeure, sauf
 d’accord parties.
 
 Art.D.86-32.- Toutefois, lorsque le préavis est si-
@@ -965,7 +965,7 @@ reporté à l’expiration desdits congés.
 
 Art.D.86-33.- En cas d’inobservation du préavis, la
 partie responsable de la rupture doit verser à l’autre
-partie, une indemnité égal e au montant des appoin-
+partie, une indemnité égale au montant des appoin-
 tements en espèces et en nature correspondant à la
 durée de ce préavis.
 
@@ -1081,7 +1081,7 @@ Les conditions générales de travail
 
 Art.D.96-2-1.- D’une manière générale, les locaux
 affectés au logement du travailleur doivent être
-construits en matériaux du rables et répondre aux
+construits en matériaux durables et répondre aux
 conditions définies à l’article D.96-2-3 suivant.
 
 Art.D.96-2-2.- Les locaux affectés au logement du
@@ -1272,7 +1272,7 @@ la fourniture de la ration journalière de vivres n’est
 pas obligatoire pour l’employeur quand le salaire
 lui-même n’est pas dû ou que ne sont pas dues les
 indemnités prévues par la législation en vigueur
-dans les cas de suspension  du contrat énumérés à
+dans les cas de suspension du contrat énumérés à
 l’article L.34 du code du travail.
 
 Art.D.96-2-14.- Quand la ration est fournie à titre
@@ -1281,7 +1281,7 @@ renoncer, à condition de prévenir son employeur
 par écrit au moins un mois à l’avance.
 
 Art.D.96-3-1.- En application de l’article L.96 ali-
-néa 3 du code de travail,  les travailleurs dont les
+néa 3 du code de travail, les travailleurs dont les
 conditions normales de vie et les habitudes alimen-
 taires nécessitent des denrées alimentaires de pre-
 mière nécessité, autres que celles prévues à la ru-
@@ -1333,7 +1333,7 @@ de la créance de salaire
 
 Art.D.117-1.- L’ouvrier détenteur de l’objet par lui
 ouvré peut, aux termes de l’article L.117 du code
-du travail, exercer le dro it de rétention dans les
+du travail, exercer le droit de rétention dans les
 formes et conditions définies ci-après.
 
 Art.D.117-2.- Les objets confiés à un ouvrier pour
@@ -1360,7 +1360,7 @@ confié.
 L’ordonnance du juge, mise au bas de la requête et
 rendu après que le propriétaire aura été entendu ou
 appelé, s’il n’est autrement ordonné, fixera le jour,
-I’heure et lieu de la vent e, commettra l’officier
+I’heure et lieu de la vente, commettra l’officier
 public qui doit y procéder et contiendra, s’il y a
 lieu, I’évaluation de la créance du requérant.
 
@@ -1373,7 +1373,7 @@ objets travaillés par lui pour se faire solder le prix
 des travaux antérieurs effectués sur d’autres objets.
 
 Art.D.117-4.- Le droit de rétention ne peut être
-exercé que par de profe ssionnels à façon. Les pro-
+exercé que par de professionnels à façon. Les pro-
 
 
 
@@ -1413,7 +1413,7 @@ concurrence :
 251.521 F
 
 Lorsque les sommes consenties par les banques ou
-autres établissements financ iers l’ont été, pour ai-
+autres établissements financiers l’ont été, pour ai-
 der à la construction ou à l’amélioration
 d’immeubles destinés à l’habitation, les quotités
 cessibles ou saisissables prévues au paragraphe
@@ -1539,7 +1539,7 @@ du ressort, des masques et dispositifs de protection
 appropriés devront être mis à la disposition des
 travailleurs.
 
-Le chef d’entreprise devr a prendre toutes mesures
+Le chef d’entreprise devra prendre toutes mesures
 utiles pour que ces masques et dispositifs soient
 maintenus en bon état de fonctionnement et désin-
 fectés avant d’être attribués à un nouveau titulaire.
@@ -1575,7 +1575,7 @@ ges et escaliers.
 
 Pour l’application de ces dispositions, est considéré
 comme local situé en sous-sol, tout local dont le
-plancher est situé à un nive au inférieur à celui du
+plancher est situé à un niveau inférieur à celui du
 sol environnant lorsqu’il n’est pas muni de fenêtres
 ou autres ouvertures à châssis mobiles ouvrant di-
 rectement sur le dehors et permettant de renouveler
@@ -1619,7 +1619,7 @@ la disposition de leur personnel.
 Les lavabos devront être installés dans les locaux
 spéciaux isolés des locaux de travail, mais placés à
 leur proximité de préférence sur le passage de la
-sortie des travailleurs. L’ installation des vestiaires
+sortie des travailleurs. L’installation des vestiaires
 sera soumise aux mêmes prescriptions dans les
 établissements occupant au moins dix travailleurs.
 
@@ -1643,7 +1643,7 @@ et celles pour le personnel féminin seront séparées.
 Art.D.170-12.- L’obligation pour le chef
 d’établissement de mettre des vestiaires à la dispo-
 sition de son personnel existe lorsque tout ou partie
-de celui-ci est, notamment , amené à modifier son
+de celui-ci est, notamment, amené à modifier son
 habillement pour l’exécution de son travail.
 
 Les vestiaires seront pourvus d’un nombre suffisant
@@ -1672,7 +1672,7 @@ ment avec les locaux fermés où le personnel est
 appelé à séjourner. Elles seront aménagées et venti-
 lées de manière à ne dégager aucune odeur. Un
 intercepteur hydraulique sera toujours installé entre
-le cabinet et la fosse  d’égout . Les cabinets
+le cabinet et la fosse d’égout . Les cabinets
 d’aisance seront convenablement éclairés.
 
 Le sol et les parois seront en matériaux imperméa-
@@ -1747,7 +1747,7 @@ apparents ou un symbole rappelant cette interdic-
 tion devra y être affiché.
 
 Art.D.170-19.- Dans les locaux où sont entrepo-
-sées ou manipulées les ma tières inflammables ap-
+sées ou manipulées les matières inflammables ap-
 partenant au premier ou au second groupe, aucun
 poste habituel de travail ne devra se trouver à plus
 de dix mètres d’une issue.
@@ -1876,7 +1876,7 @@ position des locaux l’exigera, des inscriptions bien
 visibles devront indiquer le chemin vers la sortie la
 plus rapprochée.
 
-Une mention inscrite en  caractère bien lisible
+Une mention inscrite en caractère bien lisible
 signalera « les sorties de secours ».
 
 Les établissements devront disposer d’un éclairage
@@ -1967,7 +1967,7 @@ l’inspecteur du travail.
 www.Droit-Afrique.com  Mali
 Décret d’application du Code du travail 18/29
 Art.D.170-27.- Les échafaudages, passerelles,
-planchers en encorbelle ment, plates-formes en
+planchers en encorbellement, plates-formes en
 surélévation, ainsi que leur moyen d’accès doivent
 être munis de fortes balustrades rigides placées à 90
 centimètres de hauteur.
@@ -2008,7 +2008,7 @@ dispositif rigide.
 Art.D.170-30.- Les ouvriers appelés à travailler
 dans les puits, conduites, fosses d’aisance, cuves ou
 appareils quelconques pouvant contenir des gaz
-délétères devront être att achés par une ceinture de
+délétères devront être attachés par une ceinture de
 sécurité.
 
 Art.D.170-31.- Les appareils élévateurs, tels que
@@ -2138,7 +2138,7 @@ mouvement de ces machines telles que vis
 d’arrêt, boulons, clavettes, bossages, nervures,
 • tous autres éléments susceptibles
 d’occasionner un accident au personnel de ma-
-chines telles que les mach ines à battre, broyer,
+chines telles que les machines à battre, broyer,
 calandrer, découper, écraser, hacher, laminer,
 malaxer, mélanger, meuler, pétrir, presser, tri-
 turer, scier.
@@ -2189,7 +2189,7 @@ mouvement.
 Art.D.170-46.- Il est interdit aux employeurs,
 d’installer des appareils, machines ou éléments de
 machines dangereux, pour lesquels il existe des
-dispositifs de protection d’ une efficacité reconnue,
+dispositifs de protection d’une efficacité reconnue,
 sans que ces machines soient munies d’un tel dis-
 positif.
 
@@ -2217,7 +2217,7 @@ Art.D.170-48.- Les plans relatifs à des établisse-
 ments nouveaux, à des installations nouvelles ou à
 des procédés nouveaux de fabrication, seront sou-
 mis pour avis, avant leur mise en œuvre, aux servi-
-ces de l’inspection du trava il, à l’effet de vérifier
+ces de l’inspection du travail, à l’effet de vérifier
 s’ils permettent une application correcte de la légi-
 slation concernant l’hygiène et la sécurité des tra-
 vailleurs. Dans le cas contraire, la réalisation de ces
@@ -2248,7 +2248,7 @@ rairement aux dispositions de l’article D.189-2 ci-
 dessus en prévenant l’inspecteur du travail du res-
 sort.
 
-L’avis sera donné par l’ envoi, avant le commence-
+L’avis sera donné par l’envoi, avant le commence-
 ment du travail exceptionnel, d’un télégramme ou
 d’une lettre avec accusé de réception.
 
@@ -2326,14 +2326,14 @@ tés du ministre chargé du travail.
 Art.D.189-10.- Il est interdit d’employer les fem-
 mes à la confection, à la manutention et à la vente
 d’écrits, imprimés, affiches, dessins, gravures,
-peintures, emblèmes, images  et autres objets dont
+peintures, emblèmes, images et autres objets dont
 la vente, l’offre, l’exposition, l’affichage ou la dis-
 tribution, sont réprimés par les lois pénales, comme
 contraires aux bonnes meurs.
 
 Il est également interdit d’employer les femmes à
 aucun genre de travail dans les locaux où
-s’exécutent les travaux é numérés à l’alinéa précé-
+s’exécutent les travaux énumérés à l’alinéa précé-
 dent.
 
 Art.D.189-11.- La durée totale du repos accordé
@@ -2451,9 +2451,9 @@ quelque nature que ce soit.
 Art.D.189-17.- Dans les industries dans lesquelles
 le travail s’applique à des matières qui seraient sus-
 ceptibles d’altération très rapide, lorsqu’un cas de
-force majeure ne pouvant êt re prévu ou empêché et
+force majeure ne pouvant être prévu ou empêché et
 ne présentant pas un caractère périodique, met obs-
-tacle au fonctionnement no rmal de l’établissement,
+tacle au fonctionnement normal de l’établissement,
 il peut être dérogé temporairement aux dispositions
 de l’article D.189-17 ci-dessus pour les enfants de
 sexe masculin âgés de plus de seize ans, en vue de
@@ -2465,7 +2465,7 @@ nir l’inspecteur du travail avant de faire usage de la
 dérogation prévue ci-dessus.
 
 Art.D.189-18.- Dans les industries énumérées ci-
-après, il peut être dérogé , sur autorisation spéciale
+après, il peut être dérogé, sur autorisation spéciale
 délivrée par l’inspecteur du travail, aux dispositions
 de l’article D 189- 17, en ce qui concerne les en-
 fants de sexe masculin âgés de plus de seize ans qui
@@ -2491,7 +2491,7 @@ machines, couper, trier, et apprêter le papier
 sous réserve de l’observation des prescriptions
 et interdictions prévues à l’article D 189-32 et
 aux tableaux A et B annexés,
-• 4° sucrerie où l’on traite  le sucre brut : pour
+• 4° sucrerie où l’on traite le sucre brut : pour
 laver, trier les plantes à sucre, manœuvrer les
 robinets à jus ou à eau, surveiller les filtres, ai-
 der aux batteries de diffusion, coudre des toi-
@@ -2521,14 +2521,14 @@ au-delà de 10 heures du matin.
 Art.D.189-21.- Il est interdit d’employer des en-
 fants à la confection, à la manutention et à la vente
 d’écrits, d’imprimés, affiches, dessins, gravures,
-peintures, emblèmes, images  ou autres objets dont
-la vente, I’offre, I’expos ition, l’affichage, ou la
+peintures, emblèmes, images ou autres objets dont
+la vente, I’offre, I’exposition, l’affichage, ou la
 distribution sont de nature à blesser leur moralité
 ou à exercer sur eux une influence fâcheuse.
 
 Il est également interdit d’employer les enfants à
 aucun genre de travail dans les locaux où
-s’exécutent les travaux é numérés à l’alinéa précé-
+s’exécutent les travaux énumérés à l’alinéa précé-
 dent.
 
 Art.D.189-22.- Les chefs d’établissement dans
@@ -2692,7 +2692,7 @@ nexé au présent chapitre, I’accès des locaux affec-
 tés à ces opérations est interdit aux enfants.
 
 Le travail des enfants n’est, en outre, autorisé dans
-les locaux énumérés au ta bleau B, annexé au pré-
+les locaux énumérés au tableau B, annexé au pré-
 sent chapitre, que sous les conditions spécifiées
 audit tableau.
 
@@ -2704,7 +2704,7 @@ l’entreprise ou, à défaut, devant un médecin agréé.
 Art.D.189-33.- Tout enfant nouvellement embau-
 ché fait l’objet, obligatoirement dans un délai de 15
 jours à compter de la date de son embauchage,
-d’une déclaration de l’em ployeur à l’Office Natio-
+d’une déclaration de l’employeur à l’Office Natio-
 nal de la main-d’œuvre chargée de la transmettre à
 l’inspecteur du travail.
 
@@ -2760,7 +2760,7 @@ présent chapitre, il est dérogé aux dispositions rela-
 tives à l’âge d’admission à l’emploi, en ce qui
 concerne les enfants de l’un ou l’autre sexe, âgés de
 douze ans révolus, pour les travaux domestiques et
-les travaux légers d’un ca ractère saisonnier, tels
+les travaux légers d’un caractère saisonnier, tels
 que les travaux de cueillette et de triage effectués
 dans les plantations.
 
@@ -2771,7 +2771,7 @@ en vigueur en matière d’obligation scolaire.
 Dans les centres où est normalement dispensé
 l’enseignement scolaire, l’âge minimum
 d’admission à l’emploi demeure fixé à quatorze
-ans, sauf autorisation in dividuelle accordée à titre
+ans, sauf autorisation individuelle accordée à titre
 personnel et révocable par l’inspecteur du travail,
 sur la demande de l’employeur.
 
@@ -2802,7 +2802,7 @@ fants de 12 à 14 ans ne peut excéder quatre heures
 et demie par jour.
 
 Dans tous les cas d’emploi des enfants de 12 à 14
-ans, les travaux visés à l’ article D.189-36 alinéa 1,
+ans, les travaux visés à l’article D.189-36 alinéa 1,
 sont prohibés les dimanches et jours de fêtes léga-
 les. Ces mêmes travaux sont également interdits la
 nuit pendant un intervalle d’au moins douze heures
@@ -2810,7 +2810,7 @@ consécutives compris obligatoirement entre 20 heu-
 res et 8 heures.
 
 Art.D.189-37.- L’inspecteur du travail a qualité
-pour retirer l’autorisa tion d’emploi accordée en
+pour retirer l’autorisation d’emploi accordée en
 vertu des dispositions du présent chapitre, pour tout
 établissement où il sera prouvé que les enfants de
 moins de quatorze ans employés dans
@@ -2934,7 +2934,7 @@ tie du comité.
 
 Art.D.282-5.- Le comité d’hygiène et de sécurité
 doit être réuni au moins une fois par trimestre, sauf
-dérogation accordée par l’ inspecteur du travail et
+dérogation accordée par l’inspecteur du travail et
 en outre, obligatoirement à la suite de tout accident
 qui aura entraîné ou aurait pu entraîner des consé-
 quences graves.
@@ -2949,7 +2949,7 @@ par le comité, sont rémunérées comme temps de
 travail.
 
 Dans le cas où les travailleurs membres du comité
-d’hygiène exercent égalemen t dans l’établissement
+d’hygiène exercent également dans l’établissement
 des fonctions de délégué du personnel, le temps
 passé aux réunions et aux missions confiées par le
 comité ne peut être déduit des heures dont ils dis-
@@ -2972,13 +2972,13 @@ pour mission :
 
 a) de procéder lui-même ou faire procéder par l’un
 de ses membres, à une enquête à l’occasion de tout
-accident et de toute maladi e professionnelle grave,
-c’est-à-dire ayant entraîné  la mort ou paraissant
+accident et de toute maladie professionnelle grave,
+c’est-à-dire ayant entraîné la mort ou paraissant
 devoir entraîner une incapacité permanente ou qui
 aura révélé l’existence d’un danger grave.
 
 Il peut requérir à cet effet la collaboration de per-
-sonnes qualifiées. L’enqu ête doit avoir essentielle-
+sonnes qualifiées. L’enquête doit avoir essentielle-
 ment pour objet de déterminer les causes de
 l’accident ou de la maladie, afin de rechercher les
 moyens qui permettront d’éviter tout retour.
@@ -3043,7 +3043,7 @@ plaires sont envoyés, dans le même délai à
 l’inspecteur régional du travail du ressort, le qua-
 trième exemplaire est conservé par l’entreprise.
 
-2) d’établir, en quatre exem plaires, un rapport an-
+2) d’établir, en quatre exemplaires, un rapport an-
 nuel sur l’activité du comité et de transmettre deux
 exemplaires de ce rapport à la Direction Nationale
 du Travail, un troisième exemplaire à l’institut Na-
@@ -3073,7 +3073,7 @@ reau de placement payant est délivrée par les
 autorités administratives suivantes :
 
 Le Directeur National de l’Emploi, du Travail et de
-la Sécurité Sociale lorsqu e l’activité du bureau ou
+la Sécurité Sociale lorsque l’activité du bureau ou
 de l’office s’exerce sur l’ensemble du territoire
 national ou sur plusieurs régions ;
 
@@ -3087,7 +3087,7 @@ d’agrément.
 Art.D.303-2.- Toute personne physique ou morale
 désireuse d’obtenir l’autorisation visée à l’article
 précédent doit adresser à cet effet à l’autorité admi-
-nistrative compétente un e demande indiquant la
+nistrative compétente une demande indiquant la
 zone d’activité du bureau accompagnée des pièces
 suivantes :
 • un extrait d’acte de naissance ou une copie des
@@ -3100,7 +3100,7 @@ gé ;
 • le reçu du versement de cautionnement.
 
 Art.D.303-3.- L’autorité administrative est tenue
-de faire connaître sa déci sion au postulant dans les
+de faire connaître sa décision au postulant dans les
 15 jours suivant la date du dépôt de la demande.
 
 A défaut, ou lorsque l’autorisation est refusée, le
@@ -3233,7 +3233,7 @@ Art.D.313-8.- Si l’utilisateur continue à faire tra-
 vailler, après la fin de sa mission, un travailleur
 temporaire sans avoir conclu avec lui un contrat de
 travail ou sans nouveau contrat de mise à disposi-
-tion, ce travailleur est ré puté lié à l’utilisateur par
+tion, ce travailleur est réputé lié à l’utilisateur par
 un contrat de travail à durée indéterminée.
 
 Art.D.313-9.- 1) Tout entrepreneur de travail tem-
@@ -3255,7 +3255,7 @@ tage du chiffre d’affaires annuel hors taxes, certifié
 par un expert comptable, de l’entreprise considérée.
 
 Le montant de la garantie, qui peut être révisé à
-tout moment doit faire l’ objet d’un réexamen cha-
+tout moment doit faire l’objet d’un réexamen cha-
 que année et ne doit pas être inférieur à 8 % du
 
 
@@ -3278,7 +3278,7 @@ bénéfice de discussion.
 
 5) L’entrepreneur de travail temporaire est considé-
 ré comme défaillant lorsqu’à l’expiration d’un délai
-de quinze jours suivant la  réception d’une mise en
+de quinze jours suivant la réception d’une mise en
 demeure il n’a pas payé tout ou partie des dettes
 énumérées au 1) du présent article ou lorsqu’il fait
 l’objet d’une procédure de liquidation judiciaire.
@@ -3335,11 +3335,11 @@ Art.D.313-13.- Le ministre chargé du travail, après
 s’être assuré de la conformité de la déclaration avec
 les prescriptions légales et réglementaires, en re-
 tourne un exemplaire, revêtu de son visa, à
-l’expéditeur dans la quinzai ne de la réception et un
-autre exemplaire à l’in spection du travail compé-
+l’expéditeur dans la quinzaine de la réception et un
+autre exemplaire à l’inspection du travail compé-
 tente sur le plan géographique.
 
-L’entrée en activité de l’ entreprise, de la succur-
+L’entrée en activité de l’entreprise, de la succur-
 sale, de l’agence, ou du bureau annexe ne peut pré-
 céder la réception du document mentionné à
 l’alinéa ci-dessus ou l’expiration du délai prévu par

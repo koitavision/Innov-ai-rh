@@ -7,125 +7,6 @@ extrait: 14/26
 articles: "Art.D.170 ... Art.D.170"
 ---
 
-Art.D.170-11.- Les chefs d’établissement mettront
-des lavabos et, lorsqu’il y aura lieu, des vestiaires à
-la disposition de leur personnel.
-
-Les lavabos devront être installés dans les locaux
-spéciaux isolés des locaux de travail, mais placés à
-leur proximité de préférence sur le passage de la
-sortie des travailleurs. L’ installation des vestiaires
-sera soumise aux mêmes prescriptions dans les
-établissements occupant au moins dix travailleurs.
-
-Les lavabos seront à eau courante. à raison d’un
-robinet ou orifice pour quinze personnes.
-
-Du savon et des serviettes propres seront mis à la
-disposition des travailleurs.
-
-Le sol et les parois de ces locaux spéciaux seront en
-matériaux imperméables.
-
-Ces locaux seront aérés et éclairés. Ils devront être
-tenus en état constant de propreté et nettoyés au
-moins une fois par jour.
-
-Dans les établissements occupant un personnel
-mixte, les installations pour le personnel masculin
-et celles pour le personnel féminin seront séparées.
-
-Art.D.170-12.- L’obligation pour le chef
-d’établissement de mettre des vestiaires à la dispo-
-sition de son personnel existe lorsque tout ou partie
-de celui-ci est, notamment , amené à modifier son
-habillement pour l’exécution de son travail.
-
-Les vestiaires seront pourvus d’un nombre suffisant
-de sièges et d’armoires individuelles fermant à clé
-ou à cadenas. Ces armoires seront munies d’une
-tringle porte cintre et d’un nombre suffisant de cin-
-tres.
-
-Lorsque des vêtements de travail souillés de matiè-
-res salissantes, malodorantes, pulvérulentes, explo-
-sives ou inflammables devront être rangés de façon
-habituelle dans un vestiaire, les armoires de celui-ci
-devront présenter un compartiment réservé à ces
-vêtements, munis de patères.
-
-Les armoires seront complètement nettoyées au
-moins une fois par semaine par les travailleurs aux-
-quels elles sont affectées. L’employeur assurera un
-nettoyage complet à chaque changement de titu-
-laire.
-
-Art.D.170-13.- Les travailleurs, quel qu’en soit le
-nombre devront disposer de cabinets d’aisance. Ces
-installations ne devront pas communiquer directe-
-ment avec les locaux fermés où le personnel est
-appelé à séjourner. Elles seront aménagées et venti-
-lées de manière à ne dégager aucune odeur. Un
-intercepteur hydraulique sera toujours installé entre
-le cabinet et la fosse  d’égout . Les cabinets
-d’aisance seront convenablement éclairés.
-
-Le sol et les parois seront en matériaux imperméa-
-bles. Il y aura au moins un cabinet et un urinoir
-pour vingt-cinq hommes, un cabinet pour vingt-
-cinq femmes. Dans les établissements occupant
-plus de cinquante femmes, des cabinets à sièges
-seront installés pour être mis à la disposition des
-femmes en état de grossesse.
-
-Le cabinet d’aisance et les urinoirs seront complè-
-tement nettoyés aussi souvent que nécessaire au
-moins une fois par jour.
-
-Art.D.170-14.- Un siège approprié sera mis à la
-disposition de chaque ouvrière ou employée à son
-poste de travail ou à proximité, dans tous les cas où
-la nature du travail est compatible avec la station
-assise continue ou intermittente. Ces sièges seront
-distincts de ceux qui pourront être mis à la disposi-
-tion du public.
-
-Art.D.170-15.- Les gardiens de chantiers devront
-disposer d’un abri.
-
-Art.D.170-16.- Dans le cas où tout ou partie des
-dispositions du présent décret relatives aux vestiai-
-res, lavabos, douches et cabinets d’aisance ne pour-
-raient être appliquées, l’inspecteur du travail pourra
-autoriser l’employeur à remplacer certaines des
-mesures prévues par des dispositions assurant au
-personnel des conditions d’hygiène suffisantes.
-
-Art.D.170-17.- Pour l’application des dispositions
-de la présente section, les matières inflammables
-sont classées en trois groupes :
-• Le premier groupe comprend les matières
-émettant des vapeurs inflammables, les matiè-
-res susceptibles de brûler sans apport
-d’oxygène, les matières dans un état physique
-de grande division susceptibles de former avec
-l’air un mélange explosif.
-• Le deuxième groupe comprend les autres ma-
-tières susceptibles de prendre feu presque im-
-médiatement au contact d’une flamme ou
-d’une étincelle et de propager rapidement
-l’incendie.
-• Le troisième groupe comprend les matières
-combustibles moins inflammables que les pré-
-cédentes. Un arrêté du ministre du travail fixe-
-ra la nomenclature des produits considérés.
-
-
-
-
-www.Droit-Afrique.com  Mali
-Décret d’application du Code du travail 16/29
-
 Art.D.170-18.- Les locaux où sont entreposées ou
 manipulées des matières inflammables du premier
 groupe ne pourront être éclairés que par des lampes
@@ -141,3 +22,115 @@ Ils devront être parfaitement ventilés.
 Il est interdit d’y fumer ; un avis en caractères très
 apparents ou un symbole rappelant cette interdic-
 tion devra y être affiché.
+
+Art.D.170-19.- Dans les locaux où sont entrepo-
+sées ou manipulées les matières inflammables ap-
+partenant au premier ou au second groupe, aucun
+poste habituel de travail ne devra se trouver à plus
+de dix mètres d’une issue.
+
+Les fenêtres de ces locaux devront pouvoir s’ouvrir
+sans difficulté de l’intérieur vers l’extérieur.
+
+Il est interdit de déposer et de laisser séjourner des
+matières inflammables du premier ou du deuxième
+groupe dans les escaliers, passages et couloirs ou
+sous les escaliers ainsi qu’à proximité des issues
+des locaux et bâtiments.
+
+Les récipients mobiles de plus de deux litres conte-
+nant des liquides inflammables du premier ou du
+deuxième groupe devront être étanches, s’ils sont
+en verre, ils seront munis d’une enveloppe métalli-
+que également étanche.
+
+Les chiffons, cotons, papiers, imprégnés de liquides
+inflammables ou de matières grasses devront être,
+après usage, enfermés dans des récipients métalli-
+ques clos et étanches.
+
+Art.D.170-20.- Il est interdit d’employer pour
+l’éclairage et le chauffage tout liquide émettant au
+dessus de 35º centigrades des vapeurs inflamma-
+bles si l’appareil utilisé pour I’emploi de ce liquide
+n’est pas disposé de manière à empêcher le person-
+nel d’entrer en contact avec lui et si la partie de cet
+appareil contenant le liquide n’est pas parfaitement
+étanche.
+
+Aux heures de présence du personnel, le remplis-
+sage des appareils de chauffage à combustible li-
+quide et des appareils d’éclairage soit dans les lo-
+caux de travail, soit dans les passages ou escaliers
+servant à la circulation, ne pourra être fait qu’à la
+lumière du jour et qu’à la condition qu’aucun foyer
+ne s’y trouve allumé.
+
+Les canalisations amenant les liquides ou gaz com-
+bustibles aux appareils fixes d’éclairage et de
+chauffage devront être entièrement métalliques.
+
+Les flammes des appareils de chauffage ou des
+appareils d’éclairage portatifs devront être distants
+de toute partie combustible de la construction, du
+mobilier ou des marchandises en dépôt d’au moins
+un mètre verticalement et 0,30m latéralement ; ces
+distances peuvent être réduites si un écran incom-
+bustible ne touchant pas la paroi à protéger est pla-
+cé entre celle-ci et la flamme.
+
+Art.D.170-21.- Les appareils d’éclairage portatifs
+autres que les appareils d’éclairage électriques de-
+vront avoir un support stable et solide.
+
+Les appareils d’éclairage fixes ou portatifs devront
+être pourvus d’un verre, d’un globe, d’un réseau de
+toile métallique ou de tout autre dispositif destiné à
+empêcher la flamme d’entrer en contact avec des
+matières inflammables.
+
+Les appareils d’éclairage situés dans les passages
+ne devront pas faire saillie sur les parois ou devront
+être à deux mètres du sol au moins.
+
+Les poêles, appareils à feux nus, tuyaux et chemi-
+nées seront installés de façon à ne pouvoir commu-
+niquer le feu ni à la construction, ni aux matières et
+objets placés à proximité, ni aux vêtements du per-
+sonnel.
+
+Art.D.170-22.- Les établissements devront possé-
+der des issues et dégagements judicieusement ré-
+partis afin de permettre en cas d’incendie une éva-
+cuation rapide du personnel et de la clientèle.
+
+Les issues des locaux ou bâtiments ne pourront être
+et notamment n’être jamais encombrés de mar-
+chandises ou d’objets quelconques.
+
+Les issues des locaux ou bâtiments ne pourront être
+en nombre inférieur à deux lorsqu’elles doivent
+donner passage à plus de cent personnes, apparte-
+nant ou non au personnel de l’établissement. Ce
+nombre sera augmenté d’une unité par cinq cents
+personnes ou fraction de cinq cents premières.
+
+La largeur des issues ne sera jamais inférieure à 80
+centimètres.
+
+La largeur de l’ensemble des issues ne sera pas
+inférieure à
+
+
+
+www.Droit-Afrique.com  Mali
+Décret d’application du Code du travail 17/29
+• 1 mètre 50 pour un nombre de personnes à
+évacuer compris entre vingt et un et cent,
+• 2 mètres 50 pour un nombre de personnes
+compris entre cent un et trois cents,
+• 2 mètres pour un nombre de personnes compris
+entre trois cent un et cinq cents, plus cinquante
+centimètres par cent personnes ou fraction de
+cent personnes en plus des cinq cents premiè-
+res.

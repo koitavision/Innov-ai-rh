@@ -88,12 +88,12 @@ Décret d’application du Code du travail 2/29
 • 2° pour les entreprises minières, industries de
 transformation et manufactures : entre 1 % et
 4 %.
-• 3° pour les autres entr eprises : entre 1 % et
+• 3° pour les autres entreprises : entre 1 % et
 5 %.
 
 Ce pourcentage est établi par rapport à l’effectif
 moyen mensuel des travailleurs employés dans
-l’entreprise dans les do uze mois précédant l’année
+l’entreprise dans les douze mois précédant l’année
 de référence.
 
 Art.D.7-4.- Les entreprises doivent fournir à
@@ -107,8 +107,19 @@ servant d’assiette au pourcentage.
 tis, au sens du présent décret, les conditions et
 délais dans lesquels cet effectif sera complété.
 
-A cet effet, un formulaire  établi par l’Office Natio-
+A cet effet, un formulaire établi par l’Office Natio-
 nal de la Main- d’Oeuvre et de l’Emploi sera mis à
 la disposition de l’employeur. Il devra le remplir en
 double exemplaire qu’il fera parvenir à l’inspecteur
 du travail de son ressort.
+
+Art.D.7-5.- Nul ne peut être engagé en qualité
+d’apprenti s’il n’est âgé de 14 ans au moins et de
+21 ans au plus au début de l’apprentissage. Toute-
+fois les jeunes âgés d’au moins 13 ans peuvent
+souscrire un contrat d’apprentissage s’ils justifient
+avoir effectué la scolarité du premier cycle de
+l’enseignement fondamental.
+
+Nul ne peut recevoir des apprentis s’il n’est majeur
+ou émancipé.

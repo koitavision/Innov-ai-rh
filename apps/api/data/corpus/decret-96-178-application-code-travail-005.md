@@ -7,44 +7,6 @@ extrait: 5/26
 articles: "Art.D.86 ... Art.D.86"
 ---
 
-Art.D.86-5.- Le contrat à durée déterminée fait
-obligatoirement l’objet d’un écrit établi en trois
-exemplaires. Si sa durée est supérieure à trois mois,
-I’un des exemplaires du contrat est déposé à
-l’inspection du travail.
-
-Lorsque les parties poursuivent, sans opposition de
-l’une ou de l’autre, I’exécu tion du contrat au delà
-du terme prévu, le contrat devient un contrat à du-
-rée indéterminée.
-
-Après deux renouvellements, sous réserve des ex-
-ceptions prévues à l’article L.20 le contrat est
-considéré comme ayant une durée totale indétermi-
-née. Sa résiliation, à l’expiration de l’une des pé-
-riodes déterminées, ne peut survenir qu’en respec-
-tant les règles relatives à la rupture du contrat à
-durée indéterminée.
-
-Art.D.86-6.- Lorsque le contrat est conclu pour une
-durée indéterminée, I’employeur remet au travail-
-leur, au moment de l’engagement ou au plus tard, à
-l’expiration de la période d’essai, une lettre
-d’embauche précisant les conditions particulières
-de l’emploi, notamment celles relatives à l’horaire
-de travail, au repos hebdomadaire, à la rémunéra-
-tion et, le cas échéant, aux avantages en nature.
-
-Cette lettre d’embauche est établie en triple exem-
-plaire et signée par l’employeur qui garde
-l’original. Un exemplaire est remis au travailleur et
-le troisième à l’inspecteur du travail du ressort.
-
-Art.D.86-7.- L’employeur fait procéder à l’examen
-médical du travailleur avant l’engagement définitif
-et le soumet aux visites périodiques de médecine du
-travail.
-
 Art.D.86-8.- Tout employé de maison peut être
 soumis à une période d’essai dont la durée est fixée
 à un mois renouvelable une seule fois.
@@ -141,3 +103,46 @@ ces activités.
 Ne sont pas interruptives de l’ancienneté les pério-
 des de suspension du contrat, assimilées à des pé-
 riodes de travail effectif.
+
+Art.D.86-12.- Lorsque le logement et la nourriture
+sont habituellement accordés en nature à l’employé
+de maison, le contrat ou la lettre d’engagement
+doivent spécifier la gratuité ou non de ces avanta-
+ges.
+
+S’ils sont fournis à titre onéreux, I’employeur ne
+peut effectuer, sur la rémunération du travailleur,
+une retenue supérieure à une somme équivalente à :
+• 2 heures et 1/2 du salaire minimum interpro-
+fessionnel garanti par journée de travail pour la
+nourriture,
+• 1/2 heure de ce même salaire par journée de
+travail pour le logement.
+
+A moins que l’employé ne continue à bénéficier
+des avantages en nature pendant la durée de son
+congé payé, leur valeur est prise en considération
+pour le calcul de l’allocation de congé. Elle entre
+éventuellement en compte pour le calcul des in-
+demnités de préavis et de licenciement.
+
+Art.D.86-13.- En cas de déplacement occasionnel
+du travailleur à titre professionnel hors du lieu
+habituel d’emploi, il lui est alloué une indemnité de
+déplacement calculée comme suit :
+• 3 fois le taux horaire du salaire minimum in-
+terprofessionnel garanti, lorsque le déplace-
+ment entraîne la prise d’un repas principal en
+dehors du lieu d’emploi,
+• 6 fois le taux horaire du salaire minimum in-
+terprofessionnel garanti, lorsque le déplace-
+ment entraîne la prise de deux repas principaux
+en dehors du lieu d’emploi,
+• 9 fois le taux horaire du salaire minimum in-
+terprofessionnel garanti, lorsque le déplace-
+ment entraîne la prise de deux repas principaux
+et le couchage en dehors du lieu d’emploi.
+
+L’indemnité de déplacement n’est pas exigible
+lorsque ces prestations sont fournies en nature par
+l’employeur.

@@ -7,86 +7,6 @@ extrait: 19/26
 articles: "Art.D.189 ... Art.D.189"
 ---
 
-Art.D.189-7.- Dans les établissements où
-s’effectuent les travaux dénommés au tableau A,
-annexé au présent décret, I’accès des locaux affec-
-tés à ces opérations est interdit aux femmes.
-
-Art.D.189-8.- Le travail des femmes n’est autorisé
-dans les locaux dénommés au tableau B, annexe au
-présent décret, que sous les conditions spécifiées
-audit tableau.
-
-Art.D.1S9-9.- Les tableaux A et B, figurant en an-
-nexe au présent décret, pourront être complétés au
-
-
-
-www.Droit-Afrique.com  Mali
-Décret d’application du Code du travail 21/29
-fur et à mesure des nécessités constatées, par arrê-
-tés du ministre chargé du travail.
-
-Art.D.189-10.- Il est interdit d’employer les fem-
-mes à la confection, à la manutention et à la vente
-d’écrits, imprimés, affiches, dessins, gravures,
-peintures, emblèmes, images  et autres objets dont
-la vente, l’offre, l’exposition, l’affichage ou la dis-
-tribution, sont réprimés par les lois pénales, comme
-contraires aux bonnes meurs.
-
-Il est également interdit d’employer les femmes à
-aucun genre de travail dans les locaux où
-s’exécutent les travaux é numérés à l’alinéa précé-
-dent.
-
-Art.D.189-11.- La durée totale du repos accordé
-aux mères allaitant leurs enfants est fixée à une
-heure par jour durant les heures de travail.
-
-Cette heure est indépendante du repos prévu à
-l’article D.189-2. Elle est répartie en deux périodes
-de trente minutes chacune, I’une pendant le travail
-du matin, I’autre pendant l’après-midi.
-
-Ces repos d’une demi-heure pourront être pris par
-les mères aux heures fixées d’accord parties, entre
-elles et l’employeur. A défaut d’accord, ces repos
-sont pris au milieu de la demi-journée de travail.
-
-La mère pourra toujours allaiter son enfant dans
-l’établissement.
-
-Une chambre spéciale d’allaitement devra, sur mise
-en demeure de l’inspecteur du travail, être aména-
-gée à cet effet dans tous les établissements ou à
-proximité de tout établissement employant plus de
-vingt-cinq femmes.
-
-Art.D.189-12.- Les femmes ne peuvent être em-
-ployées pendant une période de huit semaines au
-total avant et après leur accouchement.
-
-Il est notamment interdit d’employer les femmes en
-couches dans les six semaines qui suivent leur déli-
-vrance.
-
-L’interdiction visant la période qui précède
-l’accouchement s’applique lorsque la femme ou le
-service médical de l’établissement aura notifié au
-chef d’établissement l’état de grossesse et le date
-présumée de l’accouchement.
-
-Art.D.189-13.- Il est interdit de faire porter, pous-
-ser ou traîner, une charge quelconque par les fem-
-mes, dans les trois semaines qui suivent la reprise
-normale du travail, après leurs couches.
-
-La même interdiction s’applique pour les femmes
-enceintes, sous réserve de la notification de leur
-état à l’employeur, soit par les intéressées, soit par
-le service médical.
-
 Art.D.189-14.- Dans les établissements de quelque
 nature qu’ils soient, agricoles, commerciaux ou
 industriels, publics ou privés, laïcs ou religieux,
@@ -108,3 +28,106 @@ Dans les mines, galeries souterraines, minières et
 carrières ne sont pas compris dans la durée fixée au
 paragraphe précédent, le temps de la remonte et de
 la descente ni des repas.
+
+Art.D.189-16.- Les enfants âgés de moins de dix-
+huit ans, employés, ouvriers et apprentis, ne peu-
+vent être employés à aucun travail de nuit, entre 21
+heures et 5 heures du matin, dans tous les établis-
+sements industriels et notamment dans :
+• 1° les mines, carrières et industries extractives
+de toute nature,
+• 2° les industries dans lesquelles les produits
+sont manufacturés, modifiés, nettoyés, réparés,
+décorés, achevés, préparés pour la vente ou
+dans lesquelles les matières subissent une
+transformation ; y compris la construction des
+navires, les entreprises de démolition de maté-
+riel, ainsi que la production, la transformation
+et la transmission de la force motrice en géné-
+ral et de l’électricité.
+• 3° la construction, la reconstruction,
+l’entretien, la réparation, la modification ou la
+démolition de tous bâtiments et édifices ; che-
+min de fer, tramways, ports, docks, jetées, ca-
+naux, installations pour la navigation inté-
+rieure, routes, tunnels, ponts, viaducs, égouts
+ordinaires, puits, installations électriques, usi-
+nes à gaz, distribution d’eau, ou autres travaux
+de construction, ainsi que les travaux de prépa-
+ration et de fondation précédant les travaux ci-
+dessus ;
+• 4° le transport de personnes ou de marchandi-
+ses dans les docks, les quais, wharfs et entre-
+
+
+
+www.Droit-Afrique.com  Mali
+Décret d’application du Code du travail 22/29
+pôts ainsi que les entreprises de chargement ou
+de déchargement.
+
+La même interdiction s’applique aux établisse-
+ments commerciaux, aux professions libérales, aux
+offices publics ou ministériels, aux sociétés civiles,
+aux syndicats professionnels et aux associations de
+quelque nature que ce soit.
+
+Art.D.189-17.- Dans les industries dans lesquelles
+le travail s’applique à des matières qui seraient sus-
+ceptibles d’altération très rapide, lorsqu’un cas de
+force majeure ne pouvant être prévu ou empêché et
+ne présentant pas un caractère périodique, met obs-
+tacle au fonctionnement normal de l’établissement,
+il peut être dérogé temporairement aux dispositions
+de l’article D.189-17 ci-dessus pour les enfants de
+sexe masculin âgés de plus de seize ans, en vue de
+prévenir des accidents imminents ou de réparer des
+accidents survenus.
+
+Les chefs d’établissement devront toutefois préve-
+nir l’inspecteur du travail avant de faire usage de la
+dérogation prévue ci-dessus.
+
+Art.D.189-18.- Dans les industries énumérées ci-
+après, il peut être dérogé, sur autorisation spéciale
+délivrée par l’inspecteur du travail, aux dispositions
+de l’article D 189- 17, en ce qui concerne les en-
+fants de sexe masculin âgés de plus de seize ans qui
+sont employés aux travaux indispensables désignés
+ci-dessous et devant, en raison de leur nature, né-
+cessairement être continués jour et nuit :
+• 1° usines de fer et d’acier : travaux où l’on fait
+emploi des fours à réverbères ou à régénération
+et galvanisation de la tôle et du fil de fer (ex-
+cepté les ateliers de décapage), pour aider aux
+travaux accessoires d’affinage, de laminage, de
+martelage et de tréfilage, de préparation des
+moules pour objets de fonte moulée en pre-
+mière fusion,
+• 2° verrerie : pour présenter les outils, aider au
+soufflage et au moulage, porter dans les fours à
+recuire, en retirer les objets, sous réserve de
+l’observation des prescriptions et interdictions
+prévues aux articles D 189- 28, D 189-32 et
+aux tableaux A et B annexés,
+• 3° papeteries : pour aider les surveillants de
+machines, couper, trier, et apprêter le papier
+sous réserve de l’observation des prescriptions
+et interdictions prévues à l’article D 189-32 et
+aux tableaux A et B annexés,
+• 4° sucrerie où l’on traite le sucre brut : pour
+laver, trier les plantes à sucre, manœuvrer les
+robinets à jus ou à eau, surveiller les filtres, ai-
+der aux batteries de diffusion, coudre des toi-
+les, laver des appareils et des ateliers.
+
+Art.D.189-19.- Dans les usines, manufactures, mi-
+nes, minières et carrières, chantiers et leurs dépen-
+dances, les enfants ne peuvent être employés les
+jours de fêtes reconnues légales, même pour ran-
+gement d’atelier.
+
+Il est toutefois dérogé aux dispositions de l’alinéa
+précédent dans les usines à feu continu, en ce qui
+concerne les enfants de sexe masculin qui devront
+bénéficier d’un jour de repos compensateur.

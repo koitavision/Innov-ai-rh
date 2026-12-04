@@ -1,4 +1,8 @@
 @import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+/* Dark mode is class-based: the toggle puts `.dark` on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   html,
@@ -6,9 +10,326 @@
     @apply h-full;
   }
 
-  body {
-    @apply antialiased;
+  html {
+    @apply scroll-smooth;
   }
+
+  body {
+    @apply font-sans antialiased;
+    font-family:
+      "Inter Variable",
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      "Segoe UI",
+      sans-serif;
+  }
+
+  .dark body {
+    background-color: #0a0e1c;
+    color: #e5e7eb;
+  }
+
+  .dark .thin-scrollbar {
+    scrollbar-color: rgb(55 65 81) transparent;
+  }
+
+  .dark .thin-scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgb(55 65 81);
+  }
+}
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0b1026;
+  --color-brand: #0fd1ff;
+}
+
+/*
+ * Entrance animations for messages, cards and the hero: a small rise with a fade, so
+ * content appears settled rather than popping in.
+ */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes typing-dot {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes shimmer-text {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* The logo ring turning: the cyan dot orbits the ring. */
+@keyframes logo-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.logo-spin {
+  animation: logo-rotate 5s linear infinite;
+}
+
+/* The hero's opening turn: one fast revolution before the wordmark appears. */
+.logo-spin-fast {
+  animation: logo-rotate 1.4s cubic-bezier(0.6, 0, 0.3, 1) infinite;
+}
+
+/* The wordmark revealing itself letter by letter after the ring has spun up. */
+@keyframes letter-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.logo-letter {
+  display: inline-block;
+  animation: letter-in 0.45s cubic-bezier(0.21, 1.02, 0.73, 1) both;
+}
+
+/* Hero background blobs drifting slowly. */
+@keyframes blob-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(30px, -24px) scale(1.08);
+  }
+  66% {
+    transform: translate(-24px, 18px) scale(0.94);
+  }
+}
+
+.blob-drift {
+  animation: blob-drift 14s ease-in-out infinite;
+}
+
+.blob-drift-slow {
+  animation: blob-drift 20s ease-in-out infinite reverse;
+}
+
+/* Typewriter caret blink. */
+@keyframes caret-blink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  50%,
+  95% {
+    opacity: 0;
+  }
+}
+
+.caret-blink {
+  animation: caret-blink 1s step-end infinite;
+}
+
+/* Toast popping in from the bottom. */
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.toast-in {
+  animation: toast-in 0.25s cubic-bezier(0.21, 1.02, 0.73, 1) both;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.35s cubic-bezier(0.21, 1.02, 0.73, 1) both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease both;
+}
+
+.animate-float-soft {
+  animation: float-soft 5s ease-in-out infinite;
+}
+
+.typing-dot {
+  animation: typing-dot 1.2s ease-in-out infinite;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.text-shimmer {
+  background: linear-gradient(100deg, #0b1026 20%, #0fd1ff 40%, #0b1026 60%, #0fd1ff 80%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer-text 6s linear infinite;
+}
+
+/* A quiet scrollbar that only appears over the list it scrolls. */
+.thin-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(212 212 212) transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background-color: rgb(212 212 212);
+}
+
+/*
+ * A message bubble settling in: the same rise-and-fade as `fade-in-up` with a small
+ * overshoot, so replies arrive rather than appear.
+ */
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  70% {
+    transform: translateY(0) scale(1.008);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-pop-in {
+  animation: pop-in 0.38s cubic-bezier(0.21, 1.02, 0.73, 1) both;
+}
+
+/* The caret that rides the end of a streaming answer. */
+@keyframes stream-caret {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.15;
+  }
+}
+
+.stream-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  border-radius: 1px;
+  background: var(--color-brand);
+  animation: stream-caret 0.9s ease-in-out infinite;
+}
+
+/* The scroll-to-bottom button easing in at the panel's edge. */
+@keyframes fab-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fab-in {
+  animation: fab-in 0.25s cubic-bezier(0.21, 1.02, 0.73, 1) both;
+}
+
+/* The composer's focus glow: the border brightens as a soft halo settles on it. */
+@keyframes glow-in {
+  from {
+    box-shadow: 0 0 0 0 rgb(15 209 255 / 0);
+  }
+  to {
+    box-shadow: 0 0 0 4px rgb(15 209 255 / 0.15);
+  }
+}
+
+.composer-focus:focus-within {
+  animation: glow-in 0.3s ease forwards;
+}
+
+/* A card whose border itself carries a moving accent: the suggestions and feature
+ * cards hover with a traveling light instead of a flat colour change. */
+@keyframes border-sweep {
+  0% {
+    background-position: 200% 50%;
+  }
+  100% {
+    background-position: -200% 50%;
+  }
+}
+
+.card-glow {
+  background-image: linear-gradient(100deg, transparent 30%, rgb(15 209 255 / 0.25) 50%, transparent 70%);
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+}
+
+.group:hover .card-glow,
+.card-glow:hover {
+  animation: border-sweep 1.2s ease forwards;
 }
 
 /*
@@ -17,7 +338,24 @@
  */
 @media (prefers-reduced-motion: reduce) {
   .animate-pulse,
-  .animate-spin {
+  .animate-spin,
+  .animate-fade-in-up,
+  .animate-fade-in,
+  .animate-float-soft,
+  .typing-dot,
+  .text-shimmer,
+  .logo-spin,
+  .logo-spin-fast,
+  .logo-letter,
+  .blob-drift,
+  .blob-drift-slow,
+  .caret-blink,
+  .toast-in,
+  .animate-pop-in,
+  .stream-caret,
+  .animate-fab-in,
+  .composer-focus,
+  .card-glow {
     animation: none;
   }
 }

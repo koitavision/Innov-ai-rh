@@ -7,30 +7,6 @@ extrait: 4/26
 articles: "Art.D.9 ... Art.D.86"
 ---
 
-Art.D.9-6.- Les formations ayant pour objet
-l’acquisition d’une qualification professionnelle
-sont dispensées dans le cadre d’un contrat de travail
-dénommé « contrat de qualification ». Sa durée est
-comprise entre six mois et deux ans.
-
-Il doit être passé par écrit. Il fait l’objet d’un dépôt
-auprès de la direction régionale du travail.
-
-L’employeur s’engage, pour la durée prévue, à
-fournir un emploi au jeune et à lui assurer une for-
-mation qui lui permettra d’acquérir une qualifica-
-tion professionnelle reconnue dans les classifica-
-tions d’une convention collective de branche ou
-figurant sur une liste établie par le ministre chargé
-du travail.
-
-Sous réserve de dispositions contractuelles plus
-favorables, les travailleurs titulaires des contrats de
-qualification, perçoivent une rémunération déter-
-minée en fonction du salaire minimum garanti an-
-nuellement par arrêté et dont le montant est fixé et
-peut varier en fonction de l’âge du bénéficiaire.
-
 Art.D.9-7.- Le conseil supérieur du travail
 • 1° donne son avis sur les orientations de la
 politique de formation professionnelle et de
@@ -46,7 +22,7 @@ ciale,
 • 3° formule toute proposition utile en vue d’une
 meilleure adaptation des programmes et des
 méthodes aux besoins des différentes catégo-
-ries appelées à bénéfici er de la formation pro-
+ries appelées à bénéficier de la formation pro-
 fessionnelle et de la promotion sociale.
 
 Art.D.9-8.- Les autres modalités de la formation
@@ -123,7 +99,7 @@ soit à temps partiel.
 
 Art.D.86-4.- Tout engagement de personnel de
 maison, à l’exception d’un employé journalier ou
-occasionnel, fait l’objet d’ une déclaration établie
+occasionnel, fait l’objet d’une déclaration établie
 par l’employeur dans les 15 jours et adressée en
 triple exemplaire à l’organisme qui a procédé au
 placement dans les conditions prévues à l’article
@@ -132,3 +108,41 @@ L.309 du code du travail.
 Le contrat peut être conclu, conformément aux dis-
 positions légales, pour une durée déterminée ou
 indéterminée.
+
+Art.D.86-5.- Le contrat à durée déterminée fait
+obligatoirement l’objet d’un écrit établi en trois
+exemplaires. Si sa durée est supérieure à trois mois,
+I’un des exemplaires du contrat est déposé à
+l’inspection du travail.
+
+Lorsque les parties poursuivent, sans opposition de
+l’une ou de l’autre, I’exécution du contrat au delà
+du terme prévu, le contrat devient un contrat à du-
+rée indéterminée.
+
+Après deux renouvellements, sous réserve des ex-
+ceptions prévues à l’article L.20 le contrat est
+considéré comme ayant une durée totale indétermi-
+née. Sa résiliation, à l’expiration de l’une des pé-
+riodes déterminées, ne peut survenir qu’en respec-
+tant les règles relatives à la rupture du contrat à
+durée indéterminée.
+
+Art.D.86-6.- Lorsque le contrat est conclu pour une
+durée indéterminée, I’employeur remet au travail-
+leur, au moment de l’engagement ou au plus tard, à
+l’expiration de la période d’essai, une lettre
+d’embauche précisant les conditions particulières
+de l’emploi, notamment celles relatives à l’horaire
+de travail, au repos hebdomadaire, à la rémunéra-
+tion et, le cas échéant, aux avantages en nature.
+
+Cette lettre d’embauche est établie en triple exem-
+plaire et signée par l’employeur qui garde
+l’original. Un exemplaire est remis au travailleur et
+le troisième à l’inspecteur du travail du ressort.
+
+Art.D.86-7.- L’employeur fait procéder à l’examen
+médical du travailleur avant l’engagement définitif
+et le soumet aux visites périodiques de médecine du
+travail.

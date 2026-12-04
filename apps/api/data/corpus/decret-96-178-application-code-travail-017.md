@@ -4,99 +4,8 @@ source_url: "https://sgbv-ihrda.uwazi.io/api/files/1564696030153pv6xqeufbqh.pdf"
 publisher: "IHRDA/SGBV database (miroir droit-afrique.com)"
 kind: decret
 extrait: 17/26
-articles: "Art.D.170 ... Art.D.170"
+articles: "Art.D.170 ... Art.D.189"
 ---
-
-Art.D.170-33.- Le chef d’établissement sera tenu,
-sous sa responsabilité, de faire examiner journelle-
-ment l’état des dispositifs de sécurité et le bon
-fonctionnement des appareils élévateurs.
-
-Il sera également tenu de faire procéder à
-l’entretien et au graissage régulier des appareils,de
-faire vérifier les câbles et chaînes de levage tous les
-six mois et les organes de sécurité une fois l’an.
-
-Le nom et la qualité des personnes chargées de cet
-entretien, les dates de vérification et les observa-
-tions auxquelles elles auront donné lieu, seront
-consignés sur un registre tenu à la disposition de
-l’inspecteur du travail.
-
-Art.D.170-34.- Tous les appareils élévateurs de-
-vront visiblement porter l’indication donnée par le
-constructeur du maximum de poids ou d’usagers
-que l’appareil peut soulever.
-
-Art.D.170-35.- Toute machine dont une défectuosi-
-té serait susceptible d’occasionner un accident,
-devra faire l’objet d’une visite de contrôle au moins
-une fois par trimestre.
-
-Les visites seront effectuées par un personnel spé-
-cialisé, désigné à cet effet par le chef
-d’établissement et sous la responsabilité de celui-ci.
-
-Le résultat des visites sera consigné sur un registre
-dit « registre de sécurité » ouvert par le chef
-d’établissement et tenu constamment à la disposi-
-tion de l’inspecteur du travail.
-
-Art.D.170-36.- Les salles des machines génératri-
-ces et des machines motrices ne devront être acces-
-sibles qu’aux ouvriers affectés à la conduite et à
-l’entretien de ces machines.
-
-Dans les cas où celles-ci ne seraient pas disposées
-dans un local distinct, elles devront être isolées par
-des cloisons ou barrières de protection rigides
-d’une hauteur minimum de 90 cm.
-
-Art.D.170-37.- La mise en train et l’arrêt collectif
-des machines actionnées par une même commande
-devront toujours être précédés d’un signal convenu.
-
-Art.D.170-38.- L’appareil d’arrêt des machines
-motrices devra toujours être placé en dehors de la
-zone dangereuse et de telle façon que les conduc-
-teurs qui dirigent ces machines puissent l’actionner
-facilement et immédiatement.
-
-
-
-www.Droit-Afrique.com  Mali
-Décret d’application du Code du travail 19/29
-
-Les conducteurs des machines-outils, métiers, les
-contremaîtres ou chefs d’atelier devront avoir à leur
-portée les moyens de provoquer ou de demander
-l’arrêt des moteurs.
-
-Chaque machine-outil, métier, devra, en outre, être
-installée et entretenue de manière à pouvoir être
-isolée par son conducteur de la commande qui
-l’actionne par un système approprié.
-
-Art.D.170-39.- Il est interdit de procéder au net-
-toyage et au graissage des transmissions et méca-
-nismes en marche.
-
-Toutefois, lorsqu’il sera absolument indispensable
-d’y procéder, les dispositifs de sécurité nécessaires
-devront être installés à cet effet.
-
-En cas de réparation d’un organe mécanique quel-
-conque, son arrêt devra être effectué par le calage
-de l’embrayage ou du volant.
-
-Art.D.170-40.- Il est interdit d’admettre des ou-
-vriers et des ouvrières à se tenir près des machines
-s’ils ne portent des vêtements ajustés et non flot-
-tants.
-
-Les passages entre les machines auront une largeur
-d’au moins quatre-vingts centimètres. Le sol des
-intervalles sera nivelé.
 
 Art.D.170-41.- Tous appareils, machines ou élé-
 ments de machines reconnus dangereux devront
@@ -120,7 +29,7 @@ mouvement de ces machines telles que vis
 d’arrêt, boulons, clavettes, bossages, nervures,
 • tous autres éléments susceptibles
 d’occasionner un accident au personnel de ma-
-chines telles que les mach ines à battre, broyer,
+chines telles que les machines à battre, broyer,
 calandrer, découper, écraser, hacher, laminer,
 malaxer, mélanger, meuler, pétrir, presser, tri-
 turer, scier.
@@ -147,3 +56,77 @@ cours de sciage. Les scies circulaires à table de-
 vront être munies d’un couteau diviseur réglable
 fixé immédiatement en arrière de la scie et dans le
 plan de celle-ci.
+
+Art.D.170-44.- Aucun ouvrier ne devra être habi-
+tuellement occupé à un travail quelconque dans le
+plan de rotation ou aux abords immédiats d’un vo-
+lant, d’une meule ou d’un engin pesant et tournant
+à grande vitesse.
+
+Toute meule tournant à grande vitesse devra être
+enveloppée de telle sorte qu’en cas de rupture, ces
+fragments soient retenus par l’enveloppe. Une ins-
+cription très apparente indiquera le nombre de tours
+par minute qui ne devra pas être dépassé.
+
+Art.D.170-45.- Les presses à mouvement alternatif
+de tous systèmes, mues mécaniquement et utilisées
+à des travaux automatiques, devront être disposées,
+protégées et commandées de façon telle que les
+opérateurs ne puissent, de leur poste atteindre,
+même involontairement, les organes de travail en
+mouvement.
+
+Art.D.170-46.- Il est interdit aux employeurs,
+d’installer des appareils, machines ou éléments de
+machines dangereux, pour lesquels il existe des
+dispositifs de protection d’une efficacité reconnue,
+sans que ces machines soient munies d’un tel dis-
+positif.
+
+Art.D.170-47.- L’efficacité des appareils et dispo-
+sitifs de protection doit être officiellement recon-
+nue. Les dispositifs de protection homologués dans
+un pays étranger peuvent être mis en vente et utili-
+
+
+
+www.Droit-Afrique.com  Mali
+Décret d’application du Code du travail 20/29
+sés au Mali sans formalités préalables. Pour les
+dispositifs non homologués, I’efficacité de la pro-
+tection devra être reconnue par un arrêté du minis-
+tre du travail.
+
+La demande d’homologation doit être adressée au
+ministre, accompagnée d’un plan de la machine et
+du dispositif de protection et d’une notice descrip-
+tive et explicative de fonctionnement de ce disposi-
+tif
+
+Art.D.170-48.- Les plans relatifs à des établisse-
+ments nouveaux, à des installations nouvelles ou à
+des procédés nouveaux de fabrication, seront sou-
+mis pour avis, avant leur mise en œuvre, aux servi-
+ces de l’inspection du travail, à l’effet de vérifier
+s’ils permettent une application correcte de la légi-
+slation concernant l’hygiène et la sécurité des tra-
+vailleurs. Dans le cas contraire, la réalisation de ces
+plans sera subordonnée à l’exécution des modifica-
+tions ordonnées par lesdits services.
+
+
+Le travail des femmes et des enfants
+(Application de l’article L.189)
+
+Art.D.189-1.- Dans les établissements industriels et
+commerciaux, les femmes ne peuvent être em-
+ployées à un travail effectif de plus de dix heures
+par jour, coupées par un ou plusieurs repos dont la
+durée ne peut être inférieure à une heure.
+
+Art.D.189-2.- Dans les usines, manufactures, mi-
+nes, minières et carrières, chantiers, notamment de
+routes et de bâtiments et ateliers et leurs dépendan-
+ces, les femmes ne peuvent être employées à aucun
+travail de nuit.

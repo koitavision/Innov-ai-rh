@@ -7,118 +7,6 @@ extrait: 15/26
 articles: "Art.D.170 ... Art.D.170"
 ---
 
-Art.D.170-19.- Dans les locaux où sont entrepo-
-sées ou manipulées les ma tières inflammables ap-
-partenant au premier ou au second groupe, aucun
-poste habituel de travail ne devra se trouver à plus
-de dix mètres d’une issue.
-
-Les fenêtres de ces locaux devront pouvoir s’ouvrir
-sans difficulté de l’intérieur vers l’extérieur.
-
-Il est interdit de déposer et de laisser séjourner des
-matières inflammables du premier ou du deuxième
-groupe dans les escaliers, passages et couloirs ou
-sous les escaliers ainsi qu’à proximité des issues
-des locaux et bâtiments.
-
-Les récipients mobiles de plus de deux litres conte-
-nant des liquides inflammables du premier ou du
-deuxième groupe devront être étanches, s’ils sont
-en verre, ils seront munis d’une enveloppe métalli-
-que également étanche.
-
-Les chiffons, cotons, papiers, imprégnés de liquides
-inflammables ou de matières grasses devront être,
-après usage, enfermés dans des récipients métalli-
-ques clos et étanches.
-
-Art.D.170-20.- Il est interdit d’employer pour
-l’éclairage et le chauffage tout liquide émettant au
-dessus de 35º centigrades des vapeurs inflamma-
-bles si l’appareil utilisé pour I’emploi de ce liquide
-n’est pas disposé de manière à empêcher le person-
-nel d’entrer en contact avec lui et si la partie de cet
-appareil contenant le liquide n’est pas parfaitement
-étanche.
-
-Aux heures de présence du personnel, le remplis-
-sage des appareils de chauffage à combustible li-
-quide et des appareils d’éclairage soit dans les lo-
-caux de travail, soit dans les passages ou escaliers
-servant à la circulation, ne pourra être fait qu’à la
-lumière du jour et qu’à la condition qu’aucun foyer
-ne s’y trouve allumé.
-
-Les canalisations amenant les liquides ou gaz com-
-bustibles aux appareils fixes d’éclairage et de
-chauffage devront être entièrement métalliques.
-
-Les flammes des appareils de chauffage ou des
-appareils d’éclairage portatifs devront être distants
-de toute partie combustible de la construction, du
-mobilier ou des marchandises en dépôt d’au moins
-un mètre verticalement et 0,30m latéralement ; ces
-distances peuvent être réduites si un écran incom-
-bustible ne touchant pas la paroi à protéger est pla-
-cé entre celle-ci et la flamme.
-
-Art.D.170-21.- Les appareils d’éclairage portatifs
-autres que les appareils d’éclairage électriques de-
-vront avoir un support stable et solide.
-
-Les appareils d’éclairage fixes ou portatifs devront
-être pourvus d’un verre, d’un globe, d’un réseau de
-toile métallique ou de tout autre dispositif destiné à
-empêcher la flamme d’entrer en contact avec des
-matières inflammables.
-
-Les appareils d’éclairage situés dans les passages
-ne devront pas faire saillie sur les parois ou devront
-être à deux mètres du sol au moins.
-
-Les poêles, appareils à feux nus, tuyaux et chemi-
-nées seront installés de façon à ne pouvoir commu-
-niquer le feu ni à la construction, ni aux matières et
-objets placés à proximité, ni aux vêtements du per-
-sonnel.
-
-Art.D.170-22.- Les établissements devront possé-
-der des issues et dégagements judicieusement ré-
-partis afin de permettre en cas d’incendie une éva-
-cuation rapide du personnel et de la clientèle.
-
-Les issues des locaux ou bâtiments ne pourront être
-et notamment n’être jamais encombrés de mar-
-chandises ou d’objets quelconques.
-
-Les issues des locaux ou bâtiments ne pourront être
-en nombre inférieur à deux lorsqu’elles doivent
-donner passage à plus de cent personnes, apparte-
-nant ou non au personnel de l’établissement. Ce
-nombre sera augmenté d’une unité par cinq cents
-personnes ou fraction de cinq cents premières.
-
-La largeur des issues ne sera jamais inférieure à 80
-centimètres.
-
-La largeur de l’ensemble des issues ne sera pas
-inférieure à
-
-
-
-www.Droit-Afrique.com  Mali
-Décret d’application du Code du travail 17/29
-• 1 mètre 50 pour un nombre de personnes à
-évacuer compris entre vingt et un et cent,
-• 2 mètres 50 pour un nombre de personnes
-compris entre cent un et trois cents,
-• 2 mètres pour un nombre de personnes compris
-entre trois cent un et cinq cents, plus cinquante
-centimètres par cent personnes ou fraction de
-cent personnes en plus des cinq cents premiè-
-res.
-
 Art.D.170-23.- Les portes susceptibles d’être utili-
 sées pour l’évacuation de plus de vingt personnes
 et, dans tous les cas, les portes de locaux où sont
@@ -137,9 +25,118 @@ position des locaux l’exigera, des inscriptions bien
 visibles devront indiquer le chemin vers la sortie la
 plus rapprochée.
 
-Une mention inscrite en  caractère bien lisible
+Une mention inscrite en caractère bien lisible
 signalera « les sorties de secours ».
 
 Les établissements devront disposer d’un éclairage
 de sécurité pouvant fonctionner en cas
 d’interruption accidentelle de l’éclairage normal.
+
+Art.D.170-24.- Les locaux de travail situés aux
+étages ou en sous-sol devront toujours être desser-
+vis par des escaliers. L’existence d’ascenseurs, de
+monte-charge, chemin ou tapis roulants ne pourra
+justifier une diminution du nombre de la largeur
+des escaliers.
+
+Les escaliers seront munis de deux côtes de rampes
+ou de mains courantes.
+
+La largeur des escaliers ne sera jamais inférieure à
+80 centimètres.
+
+La largeur totale des escaliers ne sera pas inférieure
+à :
+• 1,50 m. pour un nombre de personnes à éva-
+cuer entre vingt et un et cent,
+• 2,50 m pour un nombre de personnes compris
+entre cent et trois cents,
+• 2,50 m pour un nombre de personnes compris
+entre trois cent et cinq cents.
+
+Plus de 50 cm par cent personnes ou fraction de
+cent personnes en plus des cinq cents premières.
+
+Art.D.170-25.- Les chefs d’établissement doivent
+prendre les mesures nécessaires pour que tout
+commencement d’incendie puisse être rapidement
+et effectivement combattu.
+
+Chaque établissement devra posséder un nombre
+suffisant d’extincteurs en bon état de fonctionne-
+ment d’une puissance suffisante et utilisant un pro-
+duit approprié au risque.
+
+Il y aura au moins un extincteur par étage, par ma-
+gasin ou entrepôt distinct.
+
+Il sera procédé au moins une fois par an à l’essai et
+à la vérification des extincteurs par une personne
+qualifiée. Le nom et la qualité de cette personne, la
+date de l’essai et de la vérification et les observa-
+tions auxquelles ceux-ci auront donné lieu seront
+inscrits sur une fiche suspendue à chaque appareil.
+
+Art.D.170-26.- Dans les établissements où peuvent
+se trouver occupées ou réunies normalement plus
+de cinquante personnes, ainsi que dans ceux, quelle
+qu’en soit l’importance où sont manipulées ou mi-
+ses en œuvre des matières inflammables apparte-
+nant au premier groupe, une affiche contenant les
+consignes à observer en cas d’incendie sera placée
+en évidence dans chaque local de travail.
+
+Cette affiche devra indiquer notamment :
+• 1° le matériel d’extinction et de sauvetage se
+trouvant dans le local ou ses abords,
+• 2° le personnel chargé de mettre en action ce
+matériel,
+• 3° les personnes chargées pour chaque local de
+diriger l’évacuation du personnel et, éventuel-
+lement, du public,
+• 4° les personnes chargées d’aviser les pom-
+piers dès le début de l’incendie,
+• 5° en très gros caractères, l’adresse et le numé-
+ro d’appel téléphonique de service des pom-
+piers.
+
+Elle rappellera que toute personne apercevant un
+début d’incendie doit donner l’alarme.
+
+Des exercices de secours et essais périodiques du
+matériel devront avoir lieu au moins tous les trois
+mois. La date de leur exécution et les observations
+auxquelles ils pourront avoir donné lieu seront
+consignées sur un registre tenu à la disposition de
+l’inspecteur du travail.
+
+
+
+
+www.Droit-Afrique.com  Mali
+Décret d’application du Code du travail 18/29
+
+Art.D.170-27.- Les échafaudages, passerelles,
+planchers en encorbellement, plates-formes en
+surélévation, ainsi que leur moyen d’accès doivent
+être munis de fortes balustrades rigides placées à 90
+centimètres de hauteur.
+
+Les ponts volants ou passerelles utilisées pour le
+chargement ou le déchargement des bateaux de-
+vront former un tout rigide et être munis des deux
+côtés de garde-corps rigides de 90 centimètres de
+haut.
+
+Art.D.170-28.- Les puits, trappes, cuves, bassins,
+réservoirs, fosses et ouvertures de descente devront
+être construits installés ou protégés dans des condi-
+tions assurant la sécurité des travailleurs.
+
+Des mesures appropriées devront garantir les tra-
+vailleurs contre les risques de débordement ou
+d’éclaboussures, ainsi que contre les risques de
+déversement par des parois des cuves, bassins, ré-
+servoirs, touries ou bonbonnes contenant des pro-
+duits susceptibles de provoquer des brûlures
+d’origine thermique.

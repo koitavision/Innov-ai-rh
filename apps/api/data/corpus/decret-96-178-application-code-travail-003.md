@@ -7,24 +7,6 @@ extrait: 3/26
 articles: "Art.D.9 ... Art.D.9"
 ---
 
-Art.D.9-1.- La formation professionnelle comporte
-une formation initiale et des formations ultérieures
-destinées aux adultes et aux jeunes déjà engagés
-dans la vie active ou qui s’y engagent. Ces forma-
-tions ultérieures constituent la formation profes-
-sionnelle continue.
-
-La formation professionnelle continue fait partie de
-l’éducation permanente. Elle a pour objet de per-
-mettre l’adaptation des travailleurs au changement
-des techniques et des conditions de travail, de favo-
-riser leur promotion sociale par l’accès aux diffé-
-rents niveaux de la culture et de la qualification
-professionnelle et leur contribution au développe-
-ment culturel, économique et social. Elle peut être
-dispensée à des salariés titulaires d’un contrat de
-travail prévoyant une formation en alternance.
-
 Art.D.9-2.- Les types d’actions de formation qui
 entrent dans le champ d’application des disposi-
 tions relatives à la formation professionnelle conti-
@@ -56,7 +38,7 @@ objet de permettre à des travailleurs salariés
 dont le contrat de travail est rompu d’accéder à
 des emplois exigeant une qualification diffé-
 rente ou à des travailleurs non-salariés
-d’accéder à de nouvelle s activités profession-
+d’accéder à de nouvelles activités profession-
 nelles.
 
 Art.D.9-3.- Les actions de formation profession-
@@ -72,7 +54,7 @@ stages qu’elles prévoient,
 formation pédagogique des éducateurs et leur
 rémunération,
 • lorsqu’elles concernent des travailleurs, les
-facilités accordées, le cas  échéant, à ces der-
+facilités accordées, le cas échéant, à ces der-
 niers, pour poursuivre les stages qu’elles pré-
 voient, notamment les congés, aménagements
 ou réductions d’horaires dont ils bénéficient en
@@ -123,3 +105,27 @@ Elles sont organisées dans le cadre :
 contrat de travail ordinaire,
 • de différents stages de formation profession-
 nelle.
+
+Art.D.9-6.- Les formations ayant pour objet
+l’acquisition d’une qualification professionnelle
+sont dispensées dans le cadre d’un contrat de travail
+dénommé « contrat de qualification ». Sa durée est
+comprise entre six mois et deux ans.
+
+Il doit être passé par écrit. Il fait l’objet d’un dépôt
+auprès de la direction régionale du travail.
+
+L’employeur s’engage, pour la durée prévue, à
+fournir un emploi au jeune et à lui assurer une for-
+mation qui lui permettra d’acquérir une qualifica-
+tion professionnelle reconnue dans les classifica-
+tions d’une convention collective de branche ou
+figurant sur une liste établie par le ministre chargé
+du travail.
+
+Sous réserve de dispositions contractuelles plus
+favorables, les travailleurs titulaires des contrats de
+qualification, perçoivent une rémunération déter-
+minée en fonction du salaire minimum garanti an-
+nuellement par arrêté et dont le montant est fixé et
+peut varier en fonction de l’âge du bénéficiaire.

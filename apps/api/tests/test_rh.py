@@ -1,5 +1,6 @@
 """Tests for the Malian HR RAG assistant: corpus, retrieval, and the chat route."""
 
+import json
 import re
 from dataclasses import replace
 from types import SimpleNamespace
@@ -37,9 +38,52 @@ class FakeClient:
         self.chat = FakeChat()
 
 
+class FakeStream:
+    """An async iterator of chat.completion.chunk events, as the SDK's stream yields them."""
+
+    def __init__(self, chunks: list[SimpleNamespace]) -> None:
+        self._chunks = chunks
+
+    def __aiter__(self) -> "FakeStream":
+        return self
+
+    async def __anext__(self) -> SimpleNamespace:
+        if not self._chunks:
+            raise StopAsyncIteration
+        return self._chunks.pop(0)
+
+
+class FakeStreamingChat:
+    def __init__(self, chunks: list[SimpleNamespace]) -> None:
+        self._chunks = chunks
+
+    async def stream_async(self, *, model: str, messages: list[dict[str, str]], **kwargs: object) -> FakeStream:
+        return FakeStream(list(self._chunks))
+
+
+class FakeStreamingClient:
+    def __init__(self) -> None:
+        self.embeddings = FakeEmbeddings()
+        self.chat = FakeStreamingChat(
+            [
+                SimpleNamespace(choices=[SimpleNamespace(delta=SimpleNamespace(content="Réponse "))]),
+                SimpleNamespace(choices=[SimpleNamespace(delta=SimpleNamespace(content="en flux, art. 131."))]),
+                SimpleNamespace(choices=[]),
+            ]
+        )
+
+
 @pytest.fixture
 def app() -> object:
     return build_app()
+
+
+@pytest.fixture(autouse=True)
+def fresh_rate_buckets():
+    """The chat route's per-IP buckets are module state; each test starts with a clean bucket."""
+    chat_module._buckets.clear()
+    yield
+    chat_module._buckets.clear()
 
 
 def test_corpus_loads_with_front_matter() -> None:
@@ -99,6 +143,65 @@ def test_chat_rejects_a_last_message_not_from_the_user(client: TestClient) -> No
 def test_chat_rejects_an_empty_history(client: TestClient) -> None:
     response = client.post("/api/v1/rh/chat", json={"messages": []})
     assert response.status_code == 422
+
+
+def test_chat_rejects_an_oversized_message(client: TestClient) -> None:
+    response = client.post(
+        "/api/v1/rh/chat",
+        json={"messages": [{"role": "user", "content": "a" * (chat_module._MAX_MESSAGE_CHARS + 1)}]},
+    )
+    assert response.status_code == 422
+
+
+def test_chat_rejects_an_oversized_history(client: TestClient) -> None:
+    messages = [{"role": "user", "content": "Question"}] * (chat_module._MAX_MESSAGES + 1)
+    response = client.post("/api/v1/rh/chat", json={"messages": messages})
+    assert response.status_code == 422
+
+
+def test_chat_streams_tokens_over_sse(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:
+    service = chat_module.service
+    service.chunks = [replace(chunk, vector=fake_vector(chunk.text)) for chunk in service.chunks]
+    service._embedded = True
+    monkeypatch.setattr(service, "embed_texts", lambda client, texts: _async_fake(texts))
+    monkeypatch.setattr(chat_module, "caller_mistral_client", lambda: FakeStreamingClient())
+
+    response = client.post(
+        "/api/v1/rh/chat",
+        json={
+            "messages": [
+                {"role": "user", "content": "La durée légale du travail ne peut excéder combien d'heures ?"}
+            ],
+            "stream": True,
+        },
+    )
+    assert response.status_code == 200
+    assert response.headers["content-type"].startswith("text/event-stream")
+    payloads = [
+        json.loads(frame[len("data: ") :])
+        for frame in response.text.split("\n\n")
+        if frame.startswith("data: ")
+    ]
+    tokens = [payload for payload in payloads if payload["type"] == "token"]
+    done = [payload for payload in payloads if payload["type"] == "done"]
+    assert "".join(payload["text"] for payload in tokens) == "Réponse en flux, art. 131."
+    assert done, "the stream must end with a done event"
+    assert done[0]["citations"]
+    assert done[0]["web_sources"] == []
+    assert done[0]["model"]
+
+
+def test_chat_rate_limits_a_burst(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:
+    service = chat_module.service
+    service.chunks = [replace(chunk, vector=fake_vector(chunk.text)) for chunk in service.chunks]
+    service._embedded = True
+    monkeypatch.setattr(service, "embed_texts", lambda client, texts: _async_fake(texts))
+    monkeypatch.setattr(chat_module, "caller_mistral_client", lambda: FakeClient())
+    payload = {"messages": [{"role": "user", "content": "Quel est le SMIG au Mali ?"}]}
+
+    for _ in range(chat_module._RATE_LIMIT):
+        assert client.post("/api/v1/rh/chat", json=payload).status_code == 200
+    assert client.post("/api/v1/rh/chat", json=payload).status_code == 429
 
 
 def test_sources_and_status_endpoints(client: TestClient) -> None:

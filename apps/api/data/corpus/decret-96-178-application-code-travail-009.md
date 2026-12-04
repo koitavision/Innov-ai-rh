@@ -7,85 +7,6 @@ extrait: 9/26
 articles: "Art.D.86 ... Art.D.96"
 ---
 
-Art.D.86-33.- En cas d’inobservation du préavis, la
-partie responsable de la rupture doit verser à l’autre
-partie, une indemnité égal e au montant des appoin-
-tements en espèces et en nature correspondant à la
-durée de ce préavis.
-
-L’employé de maison licencié qui a trouvé un nou-
-vel emploi peut, après avoir avisé son employeur,
-quitter son service dès que la moitié du préavis a
-été exécutée et ce, sans avoir à payer l’indemnité
-pour inobservation du délai.
-
-La faute lourde entraîne déchéance du droit de pré-
-avis sous réserve de l’appréciation de la juridiction
-compétente en ce qui concerne la gravité de la
-faute.
-
-Art.D.86-34.- Lorsque la maladie dépasse 6 mois,
-I’employeur qui se trouve dans la nécessite de rem-
-placer définitivement le travailleur peut prendre
-acte de la rupture du contrat résultant de l’absence
-prolongée de l’employé de maison en respectant la
-procédure légale. Il doit en aviser le travailleur par
-lettre recommandée, lui verser une indemnité com-
-pensatrice de congés payés et si les conditions
-d’ancienneté de services sont remplies, I’indemnité
-de licenciement dont il aurait bénéficié en cas de
-licenciement.
-
-Art.D.86-35.- Le personnel de maison, après une
-période de service d’une année, a droit à une in-
-demnité de licenciement, calculée sur le salaire brut
-moyen des 12 derniers mois accomplis avant la fin
-du service dans les conditions précisées aux articles
-L.53 à 55 du code du travail.
-
-On entend par période de service, celle qui s’écoule
-entre la date d’entrée du travailleur au service de
-l’employeur et la date de la cessation du travail, y
-compris de suspension du contrat, considérées
-comme période de travail.
-
-Est également admis au bénéfice de l’indemnité de
-licenciement, quelle que soit la nature du contrat
-qui le lie à son employeur, l’employé licencié qui
-réunit, à la suite de plusieurs engagements succes-
-sifs au service du même employeur, les conditions
-nécessaires à son attribution.
-
-La faute lourde justifiant la rupture immédiate du
-contrat dispense l’employeur de verser l’indemnité
-de licenciement et le préavis à l’employé de mai-
-son.
-
-Art.D.86-36.- En cas de décès du travailleur, le
-salaire de présence, les accessoires et les indemni-
-
-
-
-www.Droit-Afrique.com  Mali
-Décret d’application du Code du travail 10/29
-tés acquis à la date du décès reviennent de plein
-droit à ses ayants droit.
-Si cet employé comptait, au jour du décès, une an-
-née au moins de service, I’employeur est tenu de
-verser aux ayants droit, une indemnité d’un mon-
-tant équivalent à celui de l’indemnité de licencie-
-ment qui serait revenue au travailleur en cas de
-rupture de contrat du fait de l’employeur.
-
-Art.D.86-37.- A l’expiration de son contrat de tra-
-vail, l’employeur délivre au travailleur un certificat
-de travail qui mentionne les dates d’embauche, et
-de départ, la nature de l’emploi ou des emplois suc-
-cessivement occupés, la catégorie de classement
-ainsi que les périodes pendant lesquelles les em-
-plois ont été tenus. Il n’y est porté aucune mention
-défavorable au travailleur.
-
 Art.D.86-38.- Les dispositions afférentes aux
 voyages des travailleurs et des membres de leur
 famille, ainsi qu’au transport de leurs bagages sont
@@ -124,7 +45,7 @@ Les conditions générales de travail
 
 Art.D.96-2-1.- D’une manière générale, les locaux
 affectés au logement du travailleur doivent être
-construits en matériaux du rables et répondre aux
+construits en matériaux durables et répondre aux
 conditions définies à l’article D.96-2-3 suivant.
 
 Art.D.96-2-2.- Les locaux affectés au logement du
@@ -142,3 +63,85 @@ munément pratiqués dans les locaux
 d’habitation de la région,
 • 5) être munis de cuisines,
 • 6) être tenus en bon état d’habitabilité.
+
+Art.D.96-2-3.- Les dortoirs ne doivent être affectés
+qu’à six personnes du même sexe au maximum.
+Les dortoirs des personnes de sexe différent doi-
+vent être situés dans des bâtiments séparés.
+
+Chaque travailleur dispose, pour son usage person-
+nel, d’un lit séparé d’au moins 80 centimètres de
+celui de son voisin. Chaque ménage dispose d’un
+logement séparé. Une séparation complète doit être
+assurée entre deux logements de ménage.
+
+Art.D.96-2-4.- Le personnel doit avoir à sa disposi-
+tion de l’eau à raison de 20 litres par jour et par
+personne et les récipients nécessaires pour leurs
+soins de propreté.
+
+Lorsque les travailleurs sont logés en dortoir, un
+local de propreté distinct doit être mis à leur dispo-
+sition pour leur toilette sommaire et le lavage de
+leur linge.
+
+Un système d’évacuation des eaux usées doit être
+assuré.
+
+Art.D.96-2-5.- Des cabinets d’aisance sont mis à la
+disposition des travailleurs et doivent répondre aux
+conditions générales d’hygiène nécessaires. Ils se-
+ront désinfectés une fois par jour.
+
+L’évacuation des ordures ménagères et des détritus
+doit être assurée par incinération ou par enfouisse-
+ment.
+
+Art.D.96-2-6.- L’eau d’alimentation fournie par
+l’employeur doit être potable. Elle doit provenir, en
+principe, de puits préservés de la contamination par
+le ruissellement ou l’infiltration ou du réseau de
+distribution publique des eaux.
+
+
+
+www.Droit-Afrique.com  Mali
+Décret d’application du Code du travail 11/29
+
+S’il n’est pas possible d’utiliser l’eau de puits, ou
+celle du réseau de distribution publique, I’eau de
+boisson prise dans un cours d’eau doit être javelli-
+sée, dans les proportions convenables, ou stérilisée
+chimiquement, le matériel nécessaire à la prépara-
+tion et à la distribution de l’eau potable est fourni
+par l’employeur.
+
+Art.D.96-2-7.- Dans les établissements et entrepri-
+ses à activité itinérante, les locaux d’habitation doi-
+vent remplir les conditions générales ci-dessus. Ils
+sont construits en matériaux du pays.
+
+Le camp des travailleurs doit être construit sur un
+terrain sain, débroussaillé dans un rayon de 100
+mètres sur la périphérie. L’emplacement du camp
+doit être agréé, préalablement à toute construction,
+par l’inspecteur du travail et de la sécurité sociale
+du ressort, ou à défaut par son suppléant légal,
+après avis du représentant local de la santé publi-
+que. Le camp ne doit pas être installé à plus de 10
+Kilomètres du lieu du travail.
+
+Les maisons d’habitation constituant un camp sont
+séparées de 10 mètres au moins les unes des autres.
+L’éloignement des eaux fluviales ou de ruisselle-
+ment est assuré par des caniveaux.
+
+Des cuisines sont mises à la disposition des travail-
+leurs, elles sont largement aérées, mais parfaite-
+ment abritées de la pluie. Elles sont distantes de 25
+mètres au moins des maisons d’habitation du camp.
+
+Des fouillées sont établies à 100 mètres au moins
+du camp des travailleurs et à l’abri des regards.
+Elles sont désinfectées une fois par jour et dépla-
+cées autant que besoin est.
