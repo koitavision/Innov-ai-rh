@@ -9,6 +9,7 @@ import json
 import os
 import sys
 import time
+import traceback
 from collections import defaultdict, deque
 from pathlib import Path
 
@@ -150,6 +151,7 @@ async def chat(request: ChatRequest, http_request: Request):
     try:
         answer, hits, model = await service.answer(client, messages, top_k, extra_context=extra_context)
     except Exception as error:  # noqa: BLE001 - the failure is upstream's; the detail is not the caller's
+        traceback.print_exc(file=sys.stderr)
         raise HTTPException(status_code=502, detail="L'appel au modèle a échoué. Réessayez dans un instant.") from error
     return ChatResponse(
         answer=answer,
@@ -166,11 +168,13 @@ async def _sse_chat(client: Mistral, messages: list[dict], top_k: int, question:
         if web:
             yield _sse({"type": "status", "text": "Veille web en cours…"})
         extra_context, web_sources = await maybe_veille(client, question, web)
+        print(f"[rh] veille done, embedding corpus (chunks={len(service.chunks)}, embedded={service.embedded})", file=sys.stderr)
         async for event in service.answer_stream(client, messages, top_k, extra_context=extra_context):
             if event[0] == "token":
                 yield _sse({"type": "token", "text": event[1]})
             else:
                 _, hits, model = event
+                print(f"[rh] stream done, hits={len(hits)}, model={model}", file=sys.stderr)
                 yield _sse(
                     {
                         "type": "done",
@@ -180,6 +184,7 @@ async def _sse_chat(client: Mistral, messages: list[dict], top_k: int, question:
                     }
                 )
     except Exception:  # noqa: BLE001 - the stream is open: report, never crash mid-flight
+        traceback.print_exc(file=sys.stderr)
         yield _sse({"type": "error", "message": "L'appel au modèle a échoué. Réessayez dans un instant."})
 
 

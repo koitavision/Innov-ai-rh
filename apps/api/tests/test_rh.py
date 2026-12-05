@@ -73,6 +73,28 @@ class FakeStreamingClient:
         )
 
 
+class FakeEventedStreamingChat:
+    """The newer SDK's stream: each event wraps the chunk under ``data``."""
+
+    def __init__(self, chunks: list[SimpleNamespace]) -> None:
+        self._chunks = chunks
+
+    async def stream_async(self, *, model: str, messages: list[dict[str, str]], **kwargs: object) -> FakeStream:
+        return FakeStream([SimpleNamespace(data=chunk) for chunk in self._chunks])
+
+
+class FakeEventedStreamingClient:
+    def __init__(self) -> None:
+        self.embeddings = FakeEmbeddings()
+        self.chat = FakeEventedStreamingChat(
+            [
+                SimpleNamespace(choices=[SimpleNamespace(delta=SimpleNamespace(content="Réponse "))]),
+                SimpleNamespace(choices=[SimpleNamespace(delta=SimpleNamespace(content="en flux, art. 131."))]),
+                SimpleNamespace(choices=[]),
+            ]
+        )
+
+
 @pytest.fixture
 def app() -> object:
     return build_app()
@@ -189,6 +211,30 @@ def test_chat_streams_tokens_over_sse(client: TestClient, monkeypatch: pytest.Mo
     assert done[0]["citations"]
     assert done[0]["web_sources"] == []
     assert done[0]["model"]
+
+
+def test_chat_streams_tokens_with_the_evented_sdk_shape(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """mistralai 3.9+ wraps each chunk in a CompletionEvent whose ``data`` holds it."""
+    service = chat_module.service
+    service.chunks = [replace(chunk, vector=fake_vector(chunk.text)) for chunk in service.chunks]
+    service._embedded = True
+    monkeypatch.setattr(service, "embed_texts", lambda client, texts: _async_fake(texts))
+    monkeypatch.setattr(chat_module, "caller_mistral_client", lambda: FakeEventedStreamingClient())
+
+    response = client.post(
+        "/api/v1/rh/chat",
+        json={"messages": [{"role": "user", "content": "SMIG ?"}], "stream": True},
+    )
+    assert response.status_code == 200
+    payloads = [
+        json.loads(frame[len("data: ") :])
+        for frame in response.text.split("\n\n")
+        if frame.startswith("data: ")
+    ]
+    tokens = [payload for payload in payloads if payload["type"] == "token"]
+    assert "".join(payload["text"] for payload in tokens) == "Réponse en flux, art. 131."
 
 
 def test_chat_rate_limits_a_burst(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:

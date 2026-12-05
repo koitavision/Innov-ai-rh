@@ -180,9 +180,16 @@ class RagService:
             max_tokens=2048,
         )
         async for event in stream:
-            if not event.choices:
+            # The SDK has yielded two shapes: newer ones wrap each chunk in a CompletionEvent
+            # (the chunk lives under ``.data``), older ones yield the CompletionChunk itself
+            # (``.choices`` at the top). Accept both so the pinned and the floating SDK both stream.
+            chunk = getattr(event, "data", None)
+            if chunk is None and hasattr(event, "choices"):
+                chunk = event
+            choices = getattr(chunk, "choices", None) if chunk is not None else None
+            if not choices:
                 continue
-            delta = event.choices[0].delta
+            delta = choices[0].delta
             content = delta.content
             if isinstance(content, str) and content:
                 yield "token", content
