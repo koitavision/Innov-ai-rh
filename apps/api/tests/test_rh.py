@@ -135,6 +135,28 @@ def test_retrieval_ranks_the_relevant_chunk_first() -> None:
     assert "durée légale du travail ne peut" in hits[0][0].text
 
 
+def test_shipped_vectors_skip_embedding(tmp_path) -> None:
+    """The precomputed vectors.json covers every chunk: the process never embeds the corpus."""
+    chunks = load_corpus(CORPUS_DIR)
+    vectors_path = tmp_path / "vectors.json"
+    vectors_path.write_text(json.dumps({chunk.file: fake_vector(chunk.text) for chunk in chunks}))
+    service = RagService(chunks=load_corpus(CORPUS_DIR), system_prompt="prompt", vectors_path=vectors_path)
+    assert service.embedded is True
+    hits = service.retrieve([1.0, 0.0, 0.0, 0.0], top_k=5)
+    assert hits
+    assert "durée légale du travail ne peut" in hits[0][0].text
+
+
+def test_partial_shipped_vectors_fall_back_to_embedding(tmp_path) -> None:
+    """A stale or partial file attaches what it has and still embeds the rest on demand."""
+    chunks = load_corpus(CORPUS_DIR)
+    vectors_path = tmp_path / "vectors.json"
+    vectors_path.write_text(json.dumps({chunks[0].file: fake_vector(chunks[0].text)}))
+    service = RagService(chunks=load_corpus(CORPUS_DIR), system_prompt="prompt", vectors_path=vectors_path)
+    assert service.embedded is False
+    assert service.chunks[0].vector, "the covered chunk still gets its vector attached"
+
+
 def test_chat_answers_with_citations(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:
     service = chat_module.service
     service.chunks = [replace(chunk, vector=fake_vector(chunk.text)) for chunk in service.chunks]

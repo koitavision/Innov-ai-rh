@@ -1,10 +1,13 @@
 """The RAG service: embed the corpus once per process, retrieve chunks, answer with citations."""
 
 import asyncio
+import json
 import math
 from collections.abc import Sequence
+from dataclasses import replace
+from pathlib import Path
 
-from api.rag.corpus import Chunk, load_corpus, load_system_prompt
+from api.rag.corpus import CORPUS_DIR, Chunk, load_corpus, load_system_prompt
 from env.rh import env as rh_env
 from mistralai.client import Mistral
 
@@ -19,6 +22,11 @@ _EMBED_BATCH_CHARS = 45_000
 # length is embedded through its opening: the retrieval only needs the question's gist, and
 # the full text still reaches the chat model untruncated.
 _EMBED_QUERY_CHARS = 30_000
+
+# The corpus is static, so its vectors are precomputed (tools/corpus/embed.py) and shipped
+# alongside it. A serverless cold start then only embeds the incoming question — one call —
+# instead of re-embedding 119 chunks inside the platform's request-time budget.
+VECTORS_PATH = CORPUS_DIR / "vectors.json"
 
 
 def _cosine(a: Sequence[float], b: Sequence[float]) -> float:
@@ -37,11 +45,38 @@ class RagService:
     caller token), so the cache fills on first use and lives for the process.
     """
 
-    def __init__(self, chunks: list[Chunk] | None = None, system_prompt: str | None = None) -> None:
+    def __init__(
+        self,
+        chunks: list[Chunk] | None = None,
+        system_prompt: str | None = None,
+        vectors_path: Path | None = VECTORS_PATH,
+    ) -> None:
         self.chunks = chunks if chunks is not None else load_corpus()
         self.system_prompt = system_prompt if system_prompt is not None else load_system_prompt()
         self._lock = asyncio.Lock()
         self._embedded = False
+        self._attach_shipped_vectors(vectors_path)
+
+    def _attach_shipped_vectors(self, vectors_path: Path | None) -> None:
+        """Attach the precomputed vectors, keyed by chunk file; only when every chunk is
+        covered does the process skip embedding — a stale or partial file falls back to
+        embedding the corpus on demand, exactly as with no file at all."""
+        if vectors_path is None or not vectors_path.is_file():
+            return
+        try:
+            stored = json.loads(vectors_path.read_text(encoding="utf-8"))
+        except ValueError:
+            return
+        if not isinstance(stored, dict):
+            return
+        attached = 0
+        for index, chunk in enumerate(self.chunks):
+            vector = stored.get(chunk.file)
+            if isinstance(vector, list) and len(vector) > 0:
+                self.chunks[index] = replace(chunk, vector=vector)
+                attached += 1
+        if self.chunks and attached == len(self.chunks):
+            self._embedded = True
 
     @property
     def embedded(self) -> bool:
