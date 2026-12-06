@@ -167,18 +167,35 @@ def test_chat_rejects_an_empty_history(client: TestClient) -> None:
     assert response.status_code == 422
 
 
-def test_chat_rejects_an_oversized_message(client: TestClient) -> None:
+def test_chat_accepts_a_very_long_message(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:
+    """A question is as long as it is: a pasted contract must not be refused."""
+    service = chat_module.service
+    service.chunks = [replace(chunk, vector=fake_vector(chunk.text)) for chunk in service.chunks]
+    service._embedded = True
+    monkeypatch.setattr(service, "embed_texts", lambda client, texts: _async_fake(texts))
+    monkeypatch.setattr(chat_module, "caller_mistral_client", lambda: FakeClient())
     response = client.post(
         "/api/v1/rh/chat",
-        json={"messages": [{"role": "user", "content": "a" * (chat_module._MAX_MESSAGE_CHARS + 1)}]},
+        json={"messages": [{"role": "user", "content": "a" * 20_000}]},
     )
-    assert response.status_code == 422
+    assert response.status_code == 200
+    assert response.json()["answer"].startswith("Réponse de test")
 
 
-def test_chat_rejects_an_oversized_history(client: TestClient) -> None:
-    messages = [{"role": "user", "content": "Question"}] * (chat_module._MAX_MESSAGES + 1)
+def test_chat_accepts_a_long_stored_history(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:
+    """A stored conversation runs long; only its tail reaches the prompt, none of it is refused."""
+    service = chat_module.service
+    service.chunks = [replace(chunk, vector=fake_vector(chunk.text)) for chunk in service.chunks]
+    service._embedded = True
+    monkeypatch.setattr(service, "embed_texts", lambda client, texts: _async_fake(texts))
+    monkeypatch.setattr(chat_module, "caller_mistral_client", lambda: FakeClient())
+    messages = [
+        {"role": "user" if i % 2 == 0 else "assistant", "content": f"message {i}"} for i in range(101)
+    ]
+    messages.append({"role": "user", "content": "Et maintenant ?"})
     response = client.post("/api/v1/rh/chat", json={"messages": messages})
-    assert response.status_code == 422
+    assert response.status_code == 200
+    assert response.json()["answer"].startswith("Réponse de test")
 
 
 def test_chat_streams_tokens_over_sse(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:

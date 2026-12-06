@@ -15,6 +15,11 @@ from mistralai.client import Mistral
 # is ~13k tokens, under the 16,384-token batch cap even with a few of the largest chunks aboard.
 _EMBED_BATCH_CHARS = 45_000
 
+# The embeddings API rejects a single input beyond its token budget, so a question of any
+# length is embedded through its opening: the retrieval only needs the question's gist, and
+# the full text still reaches the chat model untruncated.
+_EMBED_QUERY_CHARS = 30_000
+
 
 def _cosine(a: Sequence[float], b: Sequence[float]) -> float:
     dot = math.fsum(x * y for x, y in zip(a, b))
@@ -115,7 +120,7 @@ class RagService:
         """
         await self.ensure_embedded(client)
         query = messages[-1]["content"]
-        query_vector = (await self.embed_texts(client, [query]))[0]
+        query_vector = (await self.embed_texts(client, [query[:_EMBED_QUERY_CHARS]]))[0]
         hits = self.retrieve(query_vector, top_k)
         context = self.build_context(hits, rh_env.rh_max_context_chars)
         if extra_context:
@@ -163,7 +168,7 @@ class RagService:
         ("done", hits, model) event, so a host can render the answer as it arrives."""
         await self.ensure_embedded(client)
         query = messages[-1]["content"]
-        query_vector = (await self.embed_texts(client, [query]))[0]
+        query_vector = (await self.embed_texts(client, [query[:_EMBED_QUERY_CHARS]]))[0]
         hits = self.retrieve(query_vector, top_k)
         context = self.build_context(hits, rh_env.rh_max_context_chars)
         if extra_context:

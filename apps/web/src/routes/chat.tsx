@@ -619,7 +619,16 @@ const Chat = () => {
         let detail = `Erreur ${response.status}`;
         try {
           const body = (await response.json()) as { detail?: unknown };
-          if (typeof body.detail === "string") detail = body.detail;
+          if (typeof body.detail === "string") {
+            detail = body.detail;
+          } else if (Array.isArray(body.detail)) {
+            // FastAPI's validation refusals arrive as a list of {msg, ...} items.
+            const reasons = body.detail
+              .map((item) => (item && typeof item === "object" && "msg" in item ? String((item as { msg: unknown }).msg) : ""))
+              .filter(Boolean)
+              .slice(0, 3);
+            if (reasons.length > 0) detail = `Requête refusée : ${reasons.join(" ; ")}`;
+          }
         } catch {
           // keep the status-based message
         }

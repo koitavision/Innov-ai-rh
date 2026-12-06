@@ -81,11 +81,11 @@ def _mistral_client() -> Mistral:
 
 class ChatMessage(BaseModel):
     role: Literal["user", "assistant"]
-    content: str = Field(min_length=1, max_length=4000)
+    content: str = Field(min_length=1)
 
 
 class ChatRequest(BaseModel):
-    messages: list[ChatMessage] = Field(min_length=1, max_length=20)
+    messages: list[ChatMessage] = Field(min_length=1)
     top_k: int | None = Field(default=None, ge=1, le=20)
     web: bool = False
     stream: bool = True

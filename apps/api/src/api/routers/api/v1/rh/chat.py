@@ -21,10 +21,10 @@ from utils.mistral import MistralNotConfiguredError, caller_mistral_client
 
 router = APIRouter()
 
-# History and message caps: the corpus context already dominates the prompt, so a longer
-# history or an oversized message only adds cost and latency, never quality.
-_MAX_MESSAGE_CHARS = 4000
-_MAX_MESSAGES = 20
+# No length caps on the request: a question is as long as it is (a pasted contract, a long
+# stored conversation), and rejecting it was breaking real usage. The embeddings API has its
+# own per-input token budget, so the service truncates only what it embeds (see RagService);
+# the full message always reaches the chat model.
 
 # In-memory per-IP rate limit, one bucket per process: each Mistral call costs money, so a
 # runaway client must not be able to spend the app's budget. The buckets cap their count so
@@ -50,11 +50,11 @@ def _rate_limited(host: str) -> bool:
 
 class ChatMessage(BaseModel):
     role: Literal["user", "assistant"]
-    content: str = Field(min_length=1, max_length=_MAX_MESSAGE_CHARS)
+    content: str = Field(min_length=1)
 
 
 class ChatRequest(BaseModel):
-    messages: list[ChatMessage] = Field(min_length=1, max_length=_MAX_MESSAGES)
+    messages: list[ChatMessage] = Field(min_length=1)
     top_k: int | None = Field(default=None, ge=1, le=20)
     web: bool = False
     stream: bool = False
