@@ -610,7 +610,11 @@ const Chat = () => {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          messages: conversation.messages.map(({ role, content }) => ({ role, content })),
+          messages: conversation.messages
+          // An interrupted reply can leave an empty message in the stored conversation;
+          // it must never sink the whole request.
+          .filter((message) => message.content.trim().length > 0)
+          .map(({ role, content }) => ({ role, content })),
           web,
           stream: true,
         }),

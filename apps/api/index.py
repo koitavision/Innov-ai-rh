@@ -80,8 +80,10 @@ def _mistral_client() -> Mistral:
 
 
 class ChatMessage(BaseModel):
+    # No length or content rules: an empty message (a reply interrupted mid-stream) must
+    # never fail the whole conversation.
     role: Literal["user", "assistant"]
-    content: str = Field(min_length=1)
+    content: str = ""
 
 
 class ChatRequest(BaseModel):

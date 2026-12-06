@@ -49,8 +49,10 @@ def _rate_limited(host: str) -> bool:
 
 
 class ChatMessage(BaseModel):
+    # No length or content rules: a message is whatever the client stored, and an empty
+    # one (a reply interrupted mid-stream) must never fail the whole conversation.
     role: Literal["user", "assistant"]
-    content: str = Field(min_length=1)
+    content: str = ""
 
 
 class ChatRequest(BaseModel):

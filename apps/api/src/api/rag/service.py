@@ -161,7 +161,8 @@ class RagService:
         if extra_context:
             context = f"{context}\n\n{extra_context}"
         system = f"{self.system_prompt}\n{context}"
-        history = messages[:-1][-rh_env.rh_history_limit :]
+        # Empty messages (an interrupted reply) carry no context: drop them from the history.
+        history = [message for message in messages[:-1] if message["content"].strip()][-rh_env.rh_history_limit :]
         chat_messages = [{"role": "system", "content": system}]
         chat_messages.extend({"role": message["role"], "content": message["content"]} for message in history)
         chat_messages.append({"role": "user", "content": query})
@@ -209,7 +210,8 @@ class RagService:
         if extra_context:
             context = f"{context}\n\n{extra_context}"
         system = f"{self.system_prompt}\n{context}"
-        history = messages[:-1][-rh_env.rh_history_limit :]
+        # Empty messages (an interrupted reply) carry no context: drop them from the history.
+        history = [message for message in messages[:-1] if message["content"].strip()][-rh_env.rh_history_limit :]
         chat_messages = [{"role": "system", "content": system}]
         chat_messages.extend({"role": message["role"], "content": message["content"]} for message in history)
         chat_messages.append({"role": "user", "content": query})

@@ -176,6 +176,28 @@ def test_chat_answers_with_citations(client: TestClient, monkeypatch: pytest.Mon
     assert data["model"]
 
 
+def test_chat_accepts_empty_content_messages(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:
+    """An interrupted reply can leave an empty assistant message in the stored history;
+    it must never fail the conversation (this is what produced the 422s)."""
+    service = chat_module.service
+    service.chunks = [replace(chunk, vector=fake_vector(chunk.text)) for chunk in service.chunks]
+    service._embedded = True
+    monkeypatch.setattr(service, "embed_texts", lambda client, texts: _async_fake(texts))
+    monkeypatch.setattr(chat_module, "caller_mistral_client", lambda: FakeClient())
+    response = client.post(
+        "/api/v1/rh/chat",
+        json={
+            "messages": [
+                {"role": "user", "content": "Bonjour"},
+                {"role": "assistant", "content": ""},
+                {"role": "user", "content": "salut"},
+            ]
+        },
+    )
+    assert response.status_code == 200
+    assert response.json()["answer"].startswith("Réponse de test")
+
+
 def test_chat_rejects_a_last_message_not_from_the_user(client: TestClient) -> None:
     response = client.post(
         "/api/v1/rh/chat",
