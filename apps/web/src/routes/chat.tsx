@@ -10,6 +10,8 @@ import {
   loadConversations,
   saveConversations,
   newConversation,
+  normalizeConversation,
+  safeUrl,
   titleFromQuestion,
   relativeDate,
 } from "../history";
@@ -294,7 +296,7 @@ const MessageBubble = ({
             {message.citations.map((citation, index) => (
               <a
                 key={`${message.at}-${citation.file}-${index}`}
-                href={citation.source_url}
+                href={safeUrl(citation.source_url)}
                 target="_blank"
                 rel="noreferrer"
                 title={citation.source_url}
@@ -317,7 +319,7 @@ const MessageBubble = ({
             {message.web_sources.map((source, index) => (
               <a
                 key={`${message.at}-web-${index}`}
-                href={source.url}
+                href={safeUrl(source.url)}
                 target="_blank"
                 rel="noreferrer"
                 title={source.url}
@@ -512,10 +514,15 @@ const Chat = () => {
       try {
         const parsed: unknown = JSON.parse(String(reader.result));
         if (!Array.isArray(parsed)) throw new Error("not an array");
-        const imported = parsed as Conversation[];
+        // An imported file is untrusted: only a well-formed conversation joins the history.
+        const imported = parsed.flatMap((entry) => {
+          const conversation = normalizeConversation(entry);
+          return conversation ? [conversation] : [];
+        });
+        if (imported.length === 0) throw new Error("no valid conversation");
         const byId = new Map(conversations.map((item) => [item.id, item]));
         for (const item of imported) {
-          if (item && typeof item.id === "string") byId.set(item.id, item);
+          byId.set(item.id, item);
         }
         persist([...byId.values()]);
         setToast(`${imported.length} conversation(s) importée(s) ✓`);
